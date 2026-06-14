@@ -93,6 +93,16 @@ streamlit run dashboard/app.py
 📍 Maps: https://www.google.com/maps?q=12.9354,77.6342
 
 ---
+## Screenshots
+![dashboard](outputs/1.png)
+![dashboard](outputs/2.png)
+![dashboard](outputs/3.png)
+
+---
+## Demo Video 
+Link : https://drive.google.com/file/d/1ksKZdkxQRPNbWM8Z9ZVd8vXqhwSXK-84/view?usp=sharing
+
+---
 
 ## 🔮 Future Improvements
 
