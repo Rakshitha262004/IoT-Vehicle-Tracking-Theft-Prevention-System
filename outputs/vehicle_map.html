@@ -1,0 +1,4880 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_61c5ce8f362f237e472fba63abf0eada {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_61c5ce8f362f237e472fba63abf0eada" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_61c5ce8f362f237e472fba63abf0eada = L.map(
+                "map_61c5ce8f362f237e472fba63abf0eada",
+                {
+                    center: [12.9141, 77.6101],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_cee1f380d218fd9b4a56093723c2bea2 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cee1f380d218fd9b4a56093723c2bea2.addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var circle_ce71c4e29e63d2418061214a9054ada1 = L.circle(
+                [12.9141, 77.6101],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 500, "stroke": true, "weight": 3}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+        var popup_31db0655a83386da3dbe51b2c1b98f36 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc2602e9ab76c56f0049fb7beace45dc = $(`<div id="html_fc2602e9ab76c56f0049fb7beace45dc" style="width: 100.0%; height: 100.0%;">Safe Geofence Zone</div>`)[0];
+                popup_31db0655a83386da3dbe51b2c1b98f36.setContent(html_fc2602e9ab76c56f0049fb7beace45dc);
+            
+        
+
+        circle_ce71c4e29e63d2418061214a9054ada1.bindPopup(popup_31db0655a83386da3dbe51b2c1b98f36)
+        ;
+
+        
+    
+    
+            var marker_c551bf5cca8b710a3b34d9da75c412c2 = L.marker(
+                [12.9141, 77.6101],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_801662e7be90136182f3bc7311791405 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_982ecfae9db4ef7c5b3a79736099a203 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2af04ceea85c11c0b93cde2c6a86621b = $(`<div id="html_2af04ceea85c11c0b93cde2c6a86621b" style="width: 100.0%; height: 100.0%;">🏠 Home Base</div>`)[0];
+                popup_982ecfae9db4ef7c5b3a79736099a203.setContent(html_2af04ceea85c11c0b93cde2c6a86621b);
+            
+        
+
+        marker_c551bf5cca8b710a3b34d9da75c412c2.bindPopup(popup_982ecfae9db4ef7c5b3a79736099a203)
+        ;
+
+        
+    
+    
+                marker_c551bf5cca8b710a3b34d9da75c412c2.setIcon(icon_801662e7be90136182f3bc7311791405);
+            
+    
+            var poly_line_fb8c6b90bf576a749e4b8aa318b6a43c = L.polyline(
+                [[12.916723, 77.61232], [12.921157, 77.614784], [12.923504, 77.617252], [12.926238, 77.620879], [12.929572, 77.625011], [12.933557, 77.628235], [12.937044, 77.630579], [12.941562, 77.63534], [12.945834, 77.638591], [12.948085, 77.64083], [12.950891, 77.643952], [12.954443, 77.648488], [12.959441, 77.652368], [12.961601, 77.657215], [12.9645, 77.661033], [12.967209, 77.665603], [12.971265, 77.667886], [12.974, 77.670163], [12.978475, 77.674413], [12.98333, 77.676846], [12.986582, 77.67889], [12.989604, 77.683237], [12.993513, 77.686688], [12.99657, 77.688952], [13.00155, 77.691327], [13.004786, 77.695896], [13.007629, 77.699124], [13.011775, 77.703159], [13.015569, 77.707902], [13.018414, 77.710208], [12.9151, 77.6111], [12.9161, 77.6121], [12.9171, 77.6131], [12.9181, 77.6141], [12.9191, 77.6151], [12.9201, 77.6161], [12.9211, 77.6171], [12.9221, 77.6181], [12.9231, 77.6191], [12.9241, 77.6201], [12.9251, 77.6211], [12.9261, 77.6221], [12.9271, 77.6231], [12.9281, 77.6241], [12.9291, 77.6251], [12.9301, 77.6261], [12.9311, 77.6271], [12.9321, 77.6281], [12.9331, 77.6291], [12.9341, 77.6301], [12.9351, 77.6311], [12.9361, 77.6321], [12.9371, 77.6331], [12.9381, 77.6341], [12.9391, 77.6351], [12.9401, 77.6361], [12.9411, 77.6371], [12.9421, 77.6381], [12.9431, 77.6391], [12.9441, 77.6401], [12.914055, 77.610085], [12.914046, 77.61], [12.914028, 77.610141], [12.914105, 77.610013], [12.914002, 77.610129], [12.914148, 77.610062], [12.914003, 77.610178], [12.914172, 77.610091], [12.9161, 77.6101], [12.91607, 77.610447], [12.915979, 77.610784], [12.915832, 77.6111], [12.915632, 77.611386], [12.915386, 77.611632], [12.9151, 77.611832], [12.914784, 77.611979], [12.9151, 77.6111], [12.9161, 77.6121], [12.9171, 77.6131], [12.9181, 77.6141], [12.9191, 77.6151], [12.9201, 77.6161], [12.9211, 77.6171], [12.9221, 77.6181], [12.91668, 77.614213], [12.919017, 77.618914], [12.922387, 77.622634], [12.927057, 77.627597], [12.929207, 77.631174], [12.933812, 77.635773], [12.937049, 77.639786], [12.939635, 77.641939], [12.914075, 77.610193], [12.914189, 77.610054], [12.91415, 77.610158], [12.914196, 77.61007], [12.914036, 77.610171], [12.914155, 77.610074], [12.914023, 77.610111], [12.914009, 77.610072], [12.9161, 77.6101], [12.91607, 77.610447], [12.915979, 77.610784], [12.915832, 77.6111], [12.915632, 77.611386], [12.915386, 77.611632], [12.9151, 77.611832], [12.914784, 77.611979], [12.9151, 77.6111], [12.9161, 77.6121], [12.9171, 77.6131], [12.9181, 77.6141], [12.9191, 77.6151], [12.9201, 77.6161], [12.9211, 77.6171], [12.9221, 77.6181], [12.918641, 77.614152], [12.923319, 77.61712], [12.928033, 77.620727], [12.932157, 77.625261], [12.934862, 77.62781], [12.937449, 77.62988], [12.941942, 77.633517], [12.946152, 77.637078]],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00d4ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var marker_c9cdd173d069cfefe264b1308216d19e = L.marker(
+                [12.916723, 77.61232],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_ab9859d01d240c2f9b678078baf0b306 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9adbc9fd09a02fac67ad2c20c0f640f1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e5753da12e41cf571bd45299fcce5e50 = $(`<div id="html_e5753da12e41cf571bd45299fcce5e50" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 13:59:49<br>         <b>Speed:</b> 74.13 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.916723412953091,77.61232015298691" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_9adbc9fd09a02fac67ad2c20c0f640f1.setContent(html_e5753da12e41cf571bd45299fcce5e50);
+            
+        
+
+        marker_c9cdd173d069cfefe264b1308216d19e.bindPopup(popup_9adbc9fd09a02fac67ad2c20c0f640f1)
+        ;
+
+        
+    
+    
+                marker_c9cdd173d069cfefe264b1308216d19e.setIcon(icon_ab9859d01d240c2f9b678078baf0b306);
+            
+    
+            var marker_d86366fb0e4d3347b7ed34a3ce92f13b = L.marker(
+                [12.921157, 77.614784],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_d8f477a7cbd0d8933b0d9a981c1ec408 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9d3263aa7c4665251d81c84eabdd540 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_28e4e690eb8252db83de97cdbb7e2a53 = $(`<div id="html_28e4e690eb8252db83de97cdbb7e2a53" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 13:59:51<br>         <b>Speed:</b> 79.77 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.921156703922355,77.61478404733721" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_e9d3263aa7c4665251d81c84eabdd540.setContent(html_28e4e690eb8252db83de97cdbb7e2a53);
+            
+        
+
+        marker_d86366fb0e4d3347b7ed34a3ce92f13b.bindPopup(popup_e9d3263aa7c4665251d81c84eabdd540)
+        ;
+
+        
+    
+    
+                marker_d86366fb0e4d3347b7ed34a3ce92f13b.setIcon(icon_d8f477a7cbd0d8933b0d9a981c1ec408);
+            
+    
+            var marker_e424c73d7d2c9db5c29549b559c07ba4 = L.marker(
+                [12.923504, 77.617252],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_64a383c18fcdb5d74c5486f284426ef7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f8ecd61cb435b56768e2f234320554e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8cdf458cdd2fc88d61019b3049684fcd = $(`<div id="html_8cdf458cdd2fc88d61019b3049684fcd" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 13:59:53<br>         <b>Speed:</b> 71.33 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.923503506624018,77.61725225515457" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3f8ecd61cb435b56768e2f234320554e.setContent(html_8cdf458cdd2fc88d61019b3049684fcd);
+            
+        
+
+        marker_e424c73d7d2c9db5c29549b559c07ba4.bindPopup(popup_3f8ecd61cb435b56768e2f234320554e)
+        ;
+
+        
+    
+    
+                marker_e424c73d7d2c9db5c29549b559c07ba4.setIcon(icon_64a383c18fcdb5d74c5486f284426ef7);
+            
+    
+            var marker_fc177edbaf6819d4e30dfb70a7b6f026 = L.marker(
+                [12.926238, 77.620879],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_60314efb865616dd0184b3d21c92a45a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_31390011b50160eb83abc2ddfa046f68 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ca96bbf6a88dc81b63af204a4da8c7a1 = $(`<div id="html_ca96bbf6a88dc81b63af204a4da8c7a1" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 13:59:55<br>         <b>Speed:</b> 81.45 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.926238171970532,77.62087851713423" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_31390011b50160eb83abc2ddfa046f68.setContent(html_ca96bbf6a88dc81b63af204a4da8c7a1);
+            
+        
+
+        marker_fc177edbaf6819d4e30dfb70a7b6f026.bindPopup(popup_31390011b50160eb83abc2ddfa046f68)
+        ;
+
+        
+    
+    
+                marker_fc177edbaf6819d4e30dfb70a7b6f026.setIcon(icon_60314efb865616dd0184b3d21c92a45a);
+            
+    
+            var marker_07ba679d16401e3786dc60ebec38bf65 = L.marker(
+                [12.929572, 77.625011],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_3ec20a3adfa25beb7b712fec4e06d102 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b75553f289cd14571551463461ea1928 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_57187724acb7adba232436ae2cd569aa = $(`<div id="html_57187724acb7adba232436ae2cd569aa" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 13:59:57<br>         <b>Speed:</b> 63.34 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.92957203920323,77.62501072847795" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_b75553f289cd14571551463461ea1928.setContent(html_57187724acb7adba232436ae2cd569aa);
+            
+        
+
+        marker_07ba679d16401e3786dc60ebec38bf65.bindPopup(popup_b75553f289cd14571551463461ea1928)
+        ;
+
+        
+    
+    
+                marker_07ba679d16401e3786dc60ebec38bf65.setIcon(icon_3ec20a3adfa25beb7b712fec4e06d102);
+            
+    
+            var marker_49a2580c71778f08975ff667ad83d2fd = L.marker(
+                [12.933557, 77.628235],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_836e9418d63c19506ae1df99dddc6c21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bc16e3d2081c375bc73f577d21002cf8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_58a837d963f177b469e0ee85f517c37b = $(`<div id="html_58a837d963f177b469e0ee85f517c37b" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 13:59:59<br>         <b>Speed:</b> 71.66 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.933557329258894,77.62823459355539" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_bc16e3d2081c375bc73f577d21002cf8.setContent(html_58a837d963f177b469e0ee85f517c37b);
+            
+        
+
+        marker_49a2580c71778f08975ff667ad83d2fd.bindPopup(popup_bc16e3d2081c375bc73f577d21002cf8)
+        ;
+
+        
+    
+    
+                marker_49a2580c71778f08975ff667ad83d2fd.setIcon(icon_836e9418d63c19506ae1df99dddc6c21);
+            
+    
+            var marker_5fc9fbbec4e404e7d42c0c5b2e274472 = L.marker(
+                [12.937044, 77.630579],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_be7f2c1defa69a3448e36d5cad4c0f73 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1623869162f09436ad1e3d6ed4e094af = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1d99e7e26c6f8112301a89fd9d0a9523 = $(`<div id="html_1d99e7e26c6f8112301a89fd9d0a9523" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:02<br>         <b>Speed:</b> 60.51 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.937043528530399,77.63057928460006" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_1623869162f09436ad1e3d6ed4e094af.setContent(html_1d99e7e26c6f8112301a89fd9d0a9523);
+            
+        
+
+        marker_5fc9fbbec4e404e7d42c0c5b2e274472.bindPopup(popup_1623869162f09436ad1e3d6ed4e094af)
+        ;
+
+        
+    
+    
+                marker_5fc9fbbec4e404e7d42c0c5b2e274472.setIcon(icon_be7f2c1defa69a3448e36d5cad4c0f73);
+            
+    
+            var marker_1160dffaee2013a7b51a1208ae00bcc5 = L.marker(
+                [12.941562, 77.63534],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f6c582cd22fdf167ab393286206bef56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d9ffdead3bc4686c16bc2539890e66e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0ae7cd1377be72f06559c396991f8fd7 = $(`<div id="html_0ae7cd1377be72f06559c396991f8fd7" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:04<br>         <b>Speed:</b> 60.76 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.941562211079896,77.63533961480697" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3d9ffdead3bc4686c16bc2539890e66e.setContent(html_0ae7cd1377be72f06559c396991f8fd7);
+            
+        
+
+        marker_1160dffaee2013a7b51a1208ae00bcc5.bindPopup(popup_3d9ffdead3bc4686c16bc2539890e66e)
+        ;
+
+        
+    
+    
+                marker_1160dffaee2013a7b51a1208ae00bcc5.setIcon(icon_f6c582cd22fdf167ab393286206bef56);
+            
+    
+            var marker_fe03da50b33ba810f87ecef264365732 = L.marker(
+                [12.945834, 77.638591],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_db95ed087cecd76d597683a750bd1ebf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53934bae96a081da691a88eafc574c70 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b7222679d64cd47e97f54f4acecd9ab1 = $(`<div id="html_b7222679d64cd47e97f54f4acecd9ab1" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:07<br>         <b>Speed:</b> 86.89 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.945834236160644,77.63859122019188" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_53934bae96a081da691a88eafc574c70.setContent(html_b7222679d64cd47e97f54f4acecd9ab1);
+            
+        
+
+        marker_fe03da50b33ba810f87ecef264365732.bindPopup(popup_53934bae96a081da691a88eafc574c70)
+        ;
+
+        
+    
+    
+                marker_fe03da50b33ba810f87ecef264365732.setIcon(icon_db95ed087cecd76d597683a750bd1ebf);
+            
+    
+            var marker_85ae588a9093eb9c4fc961eb6cfe7090 = L.marker(
+                [12.948085, 77.64083],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_4fc3a65c9af5612d05b1664c65dce476 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33fb7eecd5cca0af6b721e9ac07d4531 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_97c323b1087bf66b6105658ac6a4142f = $(`<div id="html_97c323b1087bf66b6105658ac6a4142f" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:09<br>         <b>Speed:</b> 68.84 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.948085277712206,77.64083000117411" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_33fb7eecd5cca0af6b721e9ac07d4531.setContent(html_97c323b1087bf66b6105658ac6a4142f);
+            
+        
+
+        marker_85ae588a9093eb9c4fc961eb6cfe7090.bindPopup(popup_33fb7eecd5cca0af6b721e9ac07d4531)
+        ;
+
+        
+    
+    
+                marker_85ae588a9093eb9c4fc961eb6cfe7090.setIcon(icon_4fc3a65c9af5612d05b1664c65dce476);
+            
+    
+            var marker_0fb87ebaf33ba94c169dd5f2602aa07a = L.marker(
+                [12.950891, 77.643952],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b914e3802a3f98e4e0ba68b311a80c6a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d48cad55b419851875e9a054ab32e109 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_999ac102da9237f9130c4ecb86fcc5e6 = $(`<div id="html_999ac102da9237f9130c4ecb86fcc5e6" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:11<br>         <b>Speed:</b> 76.4 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.95089097780304,77.64395176999781" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_d48cad55b419851875e9a054ab32e109.setContent(html_999ac102da9237f9130c4ecb86fcc5e6);
+            
+        
+
+        marker_0fb87ebaf33ba94c169dd5f2602aa07a.bindPopup(popup_d48cad55b419851875e9a054ab32e109)
+        ;
+
+        
+    
+    
+                marker_0fb87ebaf33ba94c169dd5f2602aa07a.setIcon(icon_b914e3802a3f98e4e0ba68b311a80c6a);
+            
+    
+            var marker_b63b22363826b35547fcc728be9ffcbf = L.marker(
+                [12.954443, 77.648488],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_dd2968c2d0acdad4082586fdc792b2e7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8df9a5a2c960910d933a7942d55719c8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ef3a815dd51be71e37a0539a9e20e0b8 = $(`<div id="html_ef3a815dd51be71e37a0539a9e20e0b8" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:13<br>         <b>Speed:</b> 64.28 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.954442677386021,77.64848782456237" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_8df9a5a2c960910d933a7942d55719c8.setContent(html_ef3a815dd51be71e37a0539a9e20e0b8);
+            
+        
+
+        marker_b63b22363826b35547fcc728be9ffcbf.bindPopup(popup_8df9a5a2c960910d933a7942d55719c8)
+        ;
+
+        
+    
+    
+                marker_b63b22363826b35547fcc728be9ffcbf.setIcon(icon_dd2968c2d0acdad4082586fdc792b2e7);
+            
+    
+            var marker_f5a815872b145ac019634f2863ddeef1 = L.marker(
+                [12.959441, 77.652368],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_1c1933d72db7a79a4f8fc793fc152867 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f23a9ba3544fdca4e5a8f829f18a3b80 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_07c68f5822107e73da569ba31c14258b = $(`<div id="html_07c68f5822107e73da569ba31c14258b" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:16<br>         <b>Speed:</b> 68.6 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.95944124603593,77.65236835658217" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_f23a9ba3544fdca4e5a8f829f18a3b80.setContent(html_07c68f5822107e73da569ba31c14258b);
+            
+        
+
+        marker_f5a815872b145ac019634f2863ddeef1.bindPopup(popup_f23a9ba3544fdca4e5a8f829f18a3b80)
+        ;
+
+        
+    
+    
+                marker_f5a815872b145ac019634f2863ddeef1.setIcon(icon_1c1933d72db7a79a4f8fc793fc152867);
+            
+    
+            var marker_1a597697f0e2330b0acd8e8444252774 = L.marker(
+                [12.961601, 77.657215],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5b0aa71cc2207af84168b747cc5d5b44 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d8202fdb48b5046d66804b9cba1a8ec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_68a88aa7a769fed696160f035d918503 = $(`<div id="html_68a88aa7a769fed696160f035d918503" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:18<br>         <b>Speed:</b> 78.24 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.961600998238229,77.65721548004441" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_2d8202fdb48b5046d66804b9cba1a8ec.setContent(html_68a88aa7a769fed696160f035d918503);
+            
+        
+
+        marker_1a597697f0e2330b0acd8e8444252774.bindPopup(popup_2d8202fdb48b5046d66804b9cba1a8ec)
+        ;
+
+        
+    
+    
+                marker_1a597697f0e2330b0acd8e8444252774.setIcon(icon_5b0aa71cc2207af84168b747cc5d5b44);
+            
+    
+            var marker_f9155b5ec24b8971afa237df4059ca98 = L.marker(
+                [12.9645, 77.661033],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_77ff4348fdcf56baa45428a809d2f375 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_641d369169f69636fc8f3178da470b7a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2227da043baaa1e1865aff812d804187 = $(`<div id="html_2227da043baaa1e1865aff812d804187" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:20<br>         <b>Speed:</b> 69.07 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.96450006412564,77.66103265673131" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_641d369169f69636fc8f3178da470b7a.setContent(html_2227da043baaa1e1865aff812d804187);
+            
+        
+
+        marker_f9155b5ec24b8971afa237df4059ca98.bindPopup(popup_641d369169f69636fc8f3178da470b7a)
+        ;
+
+        
+    
+    
+                marker_f9155b5ec24b8971afa237df4059ca98.setIcon(icon_77ff4348fdcf56baa45428a809d2f375);
+            
+    
+            var marker_40c534a7ef3e13625d9fe27cb72a4450 = L.marker(
+                [12.967209, 77.665603],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_94f84ab42fa33acd3ff383e732a15d32 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ba1eed8b691ce20a9cb0a2cc512cc29 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cc3d32940af30398f9bcb536a9143974 = $(`<div id="html_cc3d32940af30398f9bcb536a9143974" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:22<br>         <b>Speed:</b> 79.84 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.96720882029889,77.66560280531293" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3ba1eed8b691ce20a9cb0a2cc512cc29.setContent(html_cc3d32940af30398f9bcb536a9143974);
+            
+        
+
+        marker_40c534a7ef3e13625d9fe27cb72a4450.bindPopup(popup_3ba1eed8b691ce20a9cb0a2cc512cc29)
+        ;
+
+        
+    
+    
+                marker_40c534a7ef3e13625d9fe27cb72a4450.setIcon(icon_94f84ab42fa33acd3ff383e732a15d32);
+            
+    
+            var marker_f4861a17e93c230a8f103358af937b9c = L.marker(
+                [12.971265, 77.667886],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_096c790668ece380c0a12884eb1721ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eea205b1dd0099e0c7be306dfd9975f5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5f21999f71e0bb8b387dd3cf98c09c17 = $(`<div id="html_5f21999f71e0bb8b387dd3cf98c09c17" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:26<br>         <b>Speed:</b> 84.91 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.97126474053181,77.66788571006632" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_eea205b1dd0099e0c7be306dfd9975f5.setContent(html_5f21999f71e0bb8b387dd3cf98c09c17);
+            
+        
+
+        marker_f4861a17e93c230a8f103358af937b9c.bindPopup(popup_eea205b1dd0099e0c7be306dfd9975f5)
+        ;
+
+        
+    
+    
+                marker_f4861a17e93c230a8f103358af937b9c.setIcon(icon_096c790668ece380c0a12884eb1721ae);
+            
+    
+            var marker_71bbabc22a98017be309d109b5a33627 = L.marker(
+                [12.974, 77.670163],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_3e924b62e756fce2b063b6de94fb82a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_06c915582771205f8e461c4f2e0ced59 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f7ed44b8a9139f9a32368f90e5c743ae = $(`<div id="html_f7ed44b8a9139f9a32368f90e5c743ae" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:28<br>         <b>Speed:</b> 64.18 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.974000368954732,77.67016336623796" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_06c915582771205f8e461c4f2e0ced59.setContent(html_f7ed44b8a9139f9a32368f90e5c743ae);
+            
+        
+
+        marker_71bbabc22a98017be309d109b5a33627.bindPopup(popup_06c915582771205f8e461c4f2e0ced59)
+        ;
+
+        
+    
+    
+                marker_71bbabc22a98017be309d109b5a33627.setIcon(icon_3e924b62e756fce2b063b6de94fb82a2);
+            
+    
+            var marker_f5b36e0a08e41e2cf90bfe3f1f41a965 = L.marker(
+                [12.978475, 77.674413],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_094e9dedc18297d3471804845c28b4af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ef3759501d03478f0e4db8a994c330fd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e16efc43124334eff41bb4ad289af6b5 = $(`<div id="html_e16efc43124334eff41bb4ad289af6b5" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:30<br>         <b>Speed:</b> 74.68 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.978475195043407,77.67441296947307" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ef3759501d03478f0e4db8a994c330fd.setContent(html_e16efc43124334eff41bb4ad289af6b5);
+            
+        
+
+        marker_f5b36e0a08e41e2cf90bfe3f1f41a965.bindPopup(popup_ef3759501d03478f0e4db8a994c330fd)
+        ;
+
+        
+    
+    
+                marker_f5b36e0a08e41e2cf90bfe3f1f41a965.setIcon(icon_094e9dedc18297d3471804845c28b4af);
+            
+    
+            var marker_b38fa42df52a2f66bc8d766e6d822d0b = L.marker(
+                [12.98333, 77.676846],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b0fc53efad389b648a9740bd9e7cd531 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e98c571fefbcde32e8bc72a91fce5ba8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_eb5b523d5b73f16c796167b46567dbb0 = $(`<div id="html_eb5b523d5b73f16c796167b46567dbb0" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:32<br>         <b>Speed:</b> 66.03 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.983330280014044,77.67684639856957" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_e98c571fefbcde32e8bc72a91fce5ba8.setContent(html_eb5b523d5b73f16c796167b46567dbb0);
+            
+        
+
+        marker_b38fa42df52a2f66bc8d766e6d822d0b.bindPopup(popup_e98c571fefbcde32e8bc72a91fce5ba8)
+        ;
+
+        
+    
+    
+                marker_b38fa42df52a2f66bc8d766e6d822d0b.setIcon(icon_b0fc53efad389b648a9740bd9e7cd531);
+            
+    
+            var marker_727c49449578439e6796242359e0dffc = L.marker(
+                [12.986582, 77.67889],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_12d309ad77db5f8b0d3957cfd11468d6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b38806a07fb36455c1acf896a7010efb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4c4efb0bd6af196fd4401531eda288ee = $(`<div id="html_4c4efb0bd6af196fd4401531eda288ee" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:34<br>         <b>Speed:</b> 80.59 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.986582251175719,77.67889012589261" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_b38806a07fb36455c1acf896a7010efb.setContent(html_4c4efb0bd6af196fd4401531eda288ee);
+            
+        
+
+        marker_727c49449578439e6796242359e0dffc.bindPopup(popup_b38806a07fb36455c1acf896a7010efb)
+        ;
+
+        
+    
+    
+                marker_727c49449578439e6796242359e0dffc.setIcon(icon_12d309ad77db5f8b0d3957cfd11468d6);
+            
+    
+            var marker_7f1ef2155761f89117da1bc1a26180e8 = L.marker(
+                [12.989604, 77.683237],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_0c2fe959a3459045fe200ccf3c89c179 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_41232b44d769970a5894d2b7e36a1a16 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_362f663c10fed9f5d039baf42fd430d0 = $(`<div id="html_362f663c10fed9f5d039baf42fd430d0" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:36<br>         <b>Speed:</b> 83.9 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.989604156362839,77.68323664790846" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_41232b44d769970a5894d2b7e36a1a16.setContent(html_362f663c10fed9f5d039baf42fd430d0);
+            
+        
+
+        marker_7f1ef2155761f89117da1bc1a26180e8.bindPopup(popup_41232b44d769970a5894d2b7e36a1a16)
+        ;
+
+        
+    
+    
+                marker_7f1ef2155761f89117da1bc1a26180e8.setIcon(icon_0c2fe959a3459045fe200ccf3c89c179);
+            
+    
+            var marker_3b881013182cc49880c9b629f9b88f30 = L.marker(
+                [12.993513, 77.686688],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_db789d334b493f9f33a84426616c1a4e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1466c3574052bbad46f97b159b360732 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_651f6dd68592b4124b66ca9709af9e8e = $(`<div id="html_651f6dd68592b4124b66ca9709af9e8e" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:39<br>         <b>Speed:</b> 83.4 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.993513141046412,77.68668795654766" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_1466c3574052bbad46f97b159b360732.setContent(html_651f6dd68592b4124b66ca9709af9e8e);
+            
+        
+
+        marker_3b881013182cc49880c9b629f9b88f30.bindPopup(popup_1466c3574052bbad46f97b159b360732)
+        ;
+
+        
+    
+    
+                marker_3b881013182cc49880c9b629f9b88f30.setIcon(icon_db789d334b493f9f33a84426616c1a4e);
+            
+    
+            var marker_a7bb1d291b31ecb6afc894057b004c49 = L.marker(
+                [12.99657, 77.688952],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f0d8030682e682f0bb0c4ff4834b313a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d1ffa21175e9777383a5eaaf873fa63 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14e0b40468b26d9c51117eb926c19137 = $(`<div id="html_14e0b40468b26d9c51117eb926c19137" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:41<br>         <b>Speed:</b> 76.72 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.996569500900653,77.68895196181484" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_1d1ffa21175e9777383a5eaaf873fa63.setContent(html_14e0b40468b26d9c51117eb926c19137);
+            
+        
+
+        marker_a7bb1d291b31ecb6afc894057b004c49.bindPopup(popup_1d1ffa21175e9777383a5eaaf873fa63)
+        ;
+
+        
+    
+    
+                marker_a7bb1d291b31ecb6afc894057b004c49.setIcon(icon_f0d8030682e682f0bb0c4ff4834b313a);
+            
+    
+            var marker_eb8345c5dafc6f7e85fe9898ee7531aa = L.marker(
+                [13.00155, 77.691327],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_bb1a9f1ca2544f4cd3126dbc9bcfb006 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_577fa726a1d33d06caa95911fda6092d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4b212fee9871de0fb6c4e7ace1977c7e = $(`<div id="html_4b212fee9871de0fb6c4e7ace1977c7e" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:46<br>         <b>Speed:</b> 70.51 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=13.001550321374639,77.69132690288555" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_577fa726a1d33d06caa95911fda6092d.setContent(html_4b212fee9871de0fb6c4e7ace1977c7e);
+            
+        
+
+        marker_eb8345c5dafc6f7e85fe9898ee7531aa.bindPopup(popup_577fa726a1d33d06caa95911fda6092d)
+        ;
+
+        
+    
+    
+                marker_eb8345c5dafc6f7e85fe9898ee7531aa.setIcon(icon_bb1a9f1ca2544f4cd3126dbc9bcfb006);
+            
+    
+            var marker_bafc50c9c4625a6fd3b5fa17ae6dd6a0 = L.marker(
+                [13.004786, 77.695896],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_dc03e3aa98183577f9050a62a222e549 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_35428dce628022463c4ff1888269d15d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f0943b84c4b1b2858fda613884cfed73 = $(`<div id="html_f0943b84c4b1b2858fda613884cfed73" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:48<br>         <b>Speed:</b> 65.49 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=13.004786185777496,77.69589638614458" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_35428dce628022463c4ff1888269d15d.setContent(html_f0943b84c4b1b2858fda613884cfed73);
+            
+        
+
+        marker_bafc50c9c4625a6fd3b5fa17ae6dd6a0.bindPopup(popup_35428dce628022463c4ff1888269d15d)
+        ;
+
+        
+    
+    
+                marker_bafc50c9c4625a6fd3b5fa17ae6dd6a0.setIcon(icon_dc03e3aa98183577f9050a62a222e549);
+            
+    
+            var marker_2f4c7420dc3b92f8629e79fbf8750df0 = L.marker(
+                [13.007629, 77.699124],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_c01a35ce7a2bb9cbc3af5b91e4d6287f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f0509577e5f509feb3c3eac930c71f7f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a9c77dc96a12b453ce2220131799bccf = $(`<div id="html_a9c77dc96a12b453ce2220131799bccf" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:50<br>         <b>Speed:</b> 68.75 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=13.007628794214542,77.69912435992137" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_f0509577e5f509feb3c3eac930c71f7f.setContent(html_a9c77dc96a12b453ce2220131799bccf);
+            
+        
+
+        marker_2f4c7420dc3b92f8629e79fbf8750df0.bindPopup(popup_f0509577e5f509feb3c3eac930c71f7f)
+        ;
+
+        
+    
+    
+                marker_2f4c7420dc3b92f8629e79fbf8750df0.setIcon(icon_c01a35ce7a2bb9cbc3af5b91e4d6287f);
+            
+    
+            var marker_23b89001cda844bdc813d001f7295b88 = L.marker(
+                [13.011775, 77.703159],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5b7b05612569088cacb064715b9643f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_076023a8c1465e6df1ed25aa3eb3268b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_49c4b1179ec7ae76a5c6cd8574640ce2 = $(`<div id="html_49c4b1179ec7ae76a5c6cd8574640ce2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:52<br>         <b>Speed:</b> 75.62 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=13.011775472172813,77.7031587472268" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_076023a8c1465e6df1ed25aa3eb3268b.setContent(html_49c4b1179ec7ae76a5c6cd8574640ce2);
+            
+        
+
+        marker_23b89001cda844bdc813d001f7295b88.bindPopup(popup_076023a8c1465e6df1ed25aa3eb3268b)
+        ;
+
+        
+    
+    
+                marker_23b89001cda844bdc813d001f7295b88.setIcon(icon_5b7b05612569088cacb064715b9643f9);
+            
+    
+            var marker_fb539c1f7b88cc3302d4eee8f3c2e946 = L.marker(
+                [13.015569, 77.707902],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_e0e7c93b9bfc769339d6b676698f3e18 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6080909bbc29dd1d92e856dd63950170 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8dd4c3232298389d407981542802dd57 = $(`<div id="html_8dd4c3232298389d407981542802dd57" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:54<br>         <b>Speed:</b> 78.19 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=13.0155691935837,77.70790194573999" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6080909bbc29dd1d92e856dd63950170.setContent(html_8dd4c3232298389d407981542802dd57);
+            
+        
+
+        marker_fb539c1f7b88cc3302d4eee8f3c2e946.bindPopup(popup_6080909bbc29dd1d92e856dd63950170)
+        ;
+
+        
+    
+    
+                marker_fb539c1f7b88cc3302d4eee8f3c2e946.setIcon(icon_e0e7c93b9bfc769339d6b676698f3e18);
+            
+    
+            var marker_f9f80b1923497c4395774042fc9a95ee = L.marker(
+                [13.018414, 77.710208],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_0acf8ee93334a9301d07b987ed107335 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c4808b82534e7a97b897df766904e35 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_05a436d6034a867608b82be747af9721 = $(`<div id="html_05a436d6034a867608b82be747af9721" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:00:56<br>         <b>Speed:</b> 71.71 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=13.01841380117307,77.71020802373751" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_4c4808b82534e7a97b897df766904e35.setContent(html_05a436d6034a867608b82be747af9721);
+            
+        
+
+        marker_f9f80b1923497c4395774042fc9a95ee.bindPopup(popup_4c4808b82534e7a97b897df766904e35)
+        ;
+
+        
+    
+    
+                marker_f9f80b1923497c4395774042fc9a95ee.setIcon(icon_0acf8ee93334a9301d07b987ed107335);
+            
+    
+            var marker_a02012dba714730211d0eff659aff559 = L.marker(
+                [12.9151, 77.6111],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_3c27c5d2f0ba039c53ee65b8c30b2f84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e483445e0cacaaad4448790e9d826f6d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_82205d7dcf1a6484679d981947f83dd8 = $(`<div id="html_82205d7dcf1a6484679d981947f83dd8" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:01:55<br>         <b>Speed:</b> 14.91 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915099999999999,77.61110000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_e483445e0cacaaad4448790e9d826f6d.setContent(html_82205d7dcf1a6484679d981947f83dd8);
+            
+        
+
+        marker_a02012dba714730211d0eff659aff559.bindPopup(popup_e483445e0cacaaad4448790e9d826f6d)
+        ;
+
+        
+    
+    
+                marker_a02012dba714730211d0eff659aff559.setIcon(icon_3c27c5d2f0ba039c53ee65b8c30b2f84);
+            
+    
+            var marker_7c908227b4882b56a0bb113e143ad733 = L.marker(
+                [12.9161, 77.6121],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_58c6bf9937b886253a14eb98b3ab675f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26c2ad5ac0a587083b4536996a1abbdf = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ff9d3ecf9bfbb1b985201767ba699c9c = $(`<div id="html_ff9d3ecf9bfbb1b985201767ba699c9c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:01:57<br>         <b>Speed:</b> 11.78 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.916099999999998,77.61210000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_26c2ad5ac0a587083b4536996a1abbdf.setContent(html_ff9d3ecf9bfbb1b985201767ba699c9c);
+            
+        
+
+        marker_7c908227b4882b56a0bb113e143ad733.bindPopup(popup_26c2ad5ac0a587083b4536996a1abbdf)
+        ;
+
+        
+    
+    
+                marker_7c908227b4882b56a0bb113e143ad733.setIcon(icon_58c6bf9937b886253a14eb98b3ab675f);
+            
+    
+            var marker_c07243f62b5ef8b8e2cecc86a72591d0 = L.marker(
+                [12.9171, 77.6131],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_df844ab1b3d164b5b3daefbd51718930 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09c05d4cda8100737610eb54b39a1ebf = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e543e2389bde605665c50ceb7fc095e4 = $(`<div id="html_e543e2389bde605665c50ceb7fc095e4" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:01:59<br>         <b>Speed:</b> 27.58 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.917099999999998,77.61310000000002" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_09c05d4cda8100737610eb54b39a1ebf.setContent(html_e543e2389bde605665c50ceb7fc095e4);
+            
+        
+
+        marker_c07243f62b5ef8b8e2cecc86a72591d0.bindPopup(popup_09c05d4cda8100737610eb54b39a1ebf)
+        ;
+
+        
+    
+    
+                marker_c07243f62b5ef8b8e2cecc86a72591d0.setIcon(icon_df844ab1b3d164b5b3daefbd51718930);
+            
+    
+            var marker_f2e348c2efcc55e108e77b2e34584e4d = L.marker(
+                [12.9181, 77.6141],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_26059640879f728e98941445f1050285 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae5a2b3b6535cf6b0531abc8d6cf14c8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0c7860c786dfb834a5e3e47cacf848d2 = $(`<div id="html_0c7860c786dfb834a5e3e47cacf848d2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:02<br>         <b>Speed:</b> 24.96 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.918099999999997,77.61410000000002" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ae5a2b3b6535cf6b0531abc8d6cf14c8.setContent(html_0c7860c786dfb834a5e3e47cacf848d2);
+            
+        
+
+        marker_f2e348c2efcc55e108e77b2e34584e4d.bindPopup(popup_ae5a2b3b6535cf6b0531abc8d6cf14c8)
+        ;
+
+        
+    
+    
+                marker_f2e348c2efcc55e108e77b2e34584e4d.setIcon(icon_26059640879f728e98941445f1050285);
+            
+    
+            var marker_978de0e694f835462c573f785daf704b = L.marker(
+                [12.9191, 77.6151],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_a26419eb4ef8e2b96f60233ec46cec9e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e076b03c5f857fefc973141f3c1e7846 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_275629d4d6735fa6d3a898cb9b0e33ab = $(`<div id="html_275629d4d6735fa6d3a898cb9b0e33ab" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:04<br>         <b>Speed:</b> 23.18 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.919099999999997,77.61510000000003" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_e076b03c5f857fefc973141f3c1e7846.setContent(html_275629d4d6735fa6d3a898cb9b0e33ab);
+            
+        
+
+        marker_978de0e694f835462c573f785daf704b.bindPopup(popup_e076b03c5f857fefc973141f3c1e7846)
+        ;
+
+        
+    
+    
+                marker_978de0e694f835462c573f785daf704b.setIcon(icon_a26419eb4ef8e2b96f60233ec46cec9e);
+            
+    
+            var marker_e6b19fd212c98bb1d398fbd7049f09ff = L.marker(
+                [12.9201, 77.6161],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5c078aa71baa85643593a1cfbc285a9a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_76dead54461bad1d0eefb583c71e40a1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c2b3a3dc12c3702a6538eb9a38174d04 = $(`<div id="html_c2b3a3dc12c3702a6538eb9a38174d04" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:06<br>         <b>Speed:</b> 13.99 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.920099999999996,77.61610000000003" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_76dead54461bad1d0eefb583c71e40a1.setContent(html_c2b3a3dc12c3702a6538eb9a38174d04);
+            
+        
+
+        marker_e6b19fd212c98bb1d398fbd7049f09ff.bindPopup(popup_76dead54461bad1d0eefb583c71e40a1)
+        ;
+
+        
+    
+    
+                marker_e6b19fd212c98bb1d398fbd7049f09ff.setIcon(icon_5c078aa71baa85643593a1cfbc285a9a);
+            
+    
+            var marker_aca54fd2fdac79a035c9beb9533b388f = L.marker(
+                [12.9211, 77.6171],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_eeec4c34f64e21ec5f28f1892ac06297 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9038d2c201885e97d6c3ca1bb886db4d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_763e173d2187e485a1a581193094cf7e = $(`<div id="html_763e173d2187e485a1a581193094cf7e" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:09<br>         <b>Speed:</b> 26.16 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.921099999999996,77.61710000000004" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_9038d2c201885e97d6c3ca1bb886db4d.setContent(html_763e173d2187e485a1a581193094cf7e);
+            
+        
+
+        marker_aca54fd2fdac79a035c9beb9533b388f.bindPopup(popup_9038d2c201885e97d6c3ca1bb886db4d)
+        ;
+
+        
+    
+    
+                marker_aca54fd2fdac79a035c9beb9533b388f.setIcon(icon_eeec4c34f64e21ec5f28f1892ac06297);
+            
+    
+            var marker_30bd25300d58cfa9e6aa2ec5d5a361d1 = L.marker(
+                [12.9221, 77.6181],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_0348742de8e6646747be2a9c4a1255e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac286c9b179b38a3bf8fc27f69de6e93 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f83bc31648447f6a770fe607de6fb4ab = $(`<div id="html_f83bc31648447f6a770fe607de6fb4ab" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:11<br>         <b>Speed:</b> 27.42 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.922099999999995,77.61810000000004" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ac286c9b179b38a3bf8fc27f69de6e93.setContent(html_f83bc31648447f6a770fe607de6fb4ab);
+            
+        
+
+        marker_30bd25300d58cfa9e6aa2ec5d5a361d1.bindPopup(popup_ac286c9b179b38a3bf8fc27f69de6e93)
+        ;
+
+        
+    
+    
+                marker_30bd25300d58cfa9e6aa2ec5d5a361d1.setIcon(icon_0348742de8e6646747be2a9c4a1255e1);
+            
+    
+            var marker_0780b0ba7e8878eeb8d67e4591339d4f = L.marker(
+                [12.9231, 77.6191],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_777a4779645ea55cca05903a215c5956 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ccf802c0afe7101342ec8ba538e90fa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5e8ccec6d11f08cce787fcbc13eef251 = $(`<div id="html_5e8ccec6d11f08cce787fcbc13eef251" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:16<br>         <b>Speed:</b> 26.81 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.923099999999994,77.61910000000005" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6ccf802c0afe7101342ec8ba538e90fa.setContent(html_5e8ccec6d11f08cce787fcbc13eef251);
+            
+        
+
+        marker_0780b0ba7e8878eeb8d67e4591339d4f.bindPopup(popup_6ccf802c0afe7101342ec8ba538e90fa)
+        ;
+
+        
+    
+    
+                marker_0780b0ba7e8878eeb8d67e4591339d4f.setIcon(icon_777a4779645ea55cca05903a215c5956);
+            
+    
+            var marker_9cac1b40ce3f08e2d52e3894544b3b45 = L.marker(
+                [12.9241, 77.6201],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_eba4b41639cd428c604d35ea287fd699 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_157f9922ccf5982d641bb2c823e57be7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bff4f10f40750d0e14978fc35e248796 = $(`<div id="html_bff4f10f40750d0e14978fc35e248796" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:18<br>         <b>Speed:</b> 22.01 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.924099999999994,77.62010000000005" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_157f9922ccf5982d641bb2c823e57be7.setContent(html_bff4f10f40750d0e14978fc35e248796);
+            
+        
+
+        marker_9cac1b40ce3f08e2d52e3894544b3b45.bindPopup(popup_157f9922ccf5982d641bb2c823e57be7)
+        ;
+
+        
+    
+    
+                marker_9cac1b40ce3f08e2d52e3894544b3b45.setIcon(icon_eba4b41639cd428c604d35ea287fd699);
+            
+    
+            var marker_fbc09af5dac50541ac58ef44c5f51426 = L.marker(
+                [12.9251, 77.6211],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b4e9f1703aa29df739d0a5c0181f4878 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_51e4346f0de4c96b790c88a5960cce92 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6a7eccb44f2e35b54c40612234f4f4a3 = $(`<div id="html_6a7eccb44f2e35b54c40612234f4f4a3" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:20<br>         <b>Speed:</b> 22.91 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.925099999999993,77.62110000000006" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_51e4346f0de4c96b790c88a5960cce92.setContent(html_6a7eccb44f2e35b54c40612234f4f4a3);
+            
+        
+
+        marker_fbc09af5dac50541ac58ef44c5f51426.bindPopup(popup_51e4346f0de4c96b790c88a5960cce92)
+        ;
+
+        
+    
+    
+                marker_fbc09af5dac50541ac58ef44c5f51426.setIcon(icon_b4e9f1703aa29df739d0a5c0181f4878);
+            
+    
+            var marker_8c212880e4da40e3040b495c494e1459 = L.marker(
+                [12.9261, 77.6221],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_cbf600c00d40c1276abd69fc5c0a0ed0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98c9d6f2a0d4db0763ebeadf711664e9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3be6cd24bb7fe951f2574b1fe1a08590 = $(`<div id="html_3be6cd24bb7fe951f2574b1fe1a08590" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:22<br>         <b>Speed:</b> 27.68 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.926099999999993,77.62210000000006" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_98c9d6f2a0d4db0763ebeadf711664e9.setContent(html_3be6cd24bb7fe951f2574b1fe1a08590);
+            
+        
+
+        marker_8c212880e4da40e3040b495c494e1459.bindPopup(popup_98c9d6f2a0d4db0763ebeadf711664e9)
+        ;
+
+        
+    
+    
+                marker_8c212880e4da40e3040b495c494e1459.setIcon(icon_cbf600c00d40c1276abd69fc5c0a0ed0);
+            
+    
+            var marker_0720c5bdb575993d91a61299e9dd20d3 = L.marker(
+                [12.9271, 77.6231],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_965b6cd200a3cdc0f3c5ff70d92eff4a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_392cb38643bb76495d489b45b41aa5da = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e0715257c0d3653be5956e19b7831032 = $(`<div id="html_e0715257c0d3653be5956e19b7831032" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:24<br>         <b>Speed:</b> 12.63 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.927099999999992,77.62310000000006" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_392cb38643bb76495d489b45b41aa5da.setContent(html_e0715257c0d3653be5956e19b7831032);
+            
+        
+
+        marker_0720c5bdb575993d91a61299e9dd20d3.bindPopup(popup_392cb38643bb76495d489b45b41aa5da)
+        ;
+
+        
+    
+    
+                marker_0720c5bdb575993d91a61299e9dd20d3.setIcon(icon_965b6cd200a3cdc0f3c5ff70d92eff4a);
+            
+    
+            var marker_4e5867ceda080323714808e3eff792a2 = L.marker(
+                [12.9281, 77.6241],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_ef10ae1110e149e6a22e12892ec75bbd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_11eb462d58f455b67dd20e8d1983c8fc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e8618bf4eefc0be84807445a0dcb7724 = $(`<div id="html_e8618bf4eefc0be84807445a0dcb7724" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:26<br>         <b>Speed:</b> 21.89 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.928099999999992,77.62410000000007" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_11eb462d58f455b67dd20e8d1983c8fc.setContent(html_e8618bf4eefc0be84807445a0dcb7724);
+            
+        
+
+        marker_4e5867ceda080323714808e3eff792a2.bindPopup(popup_11eb462d58f455b67dd20e8d1983c8fc)
+        ;
+
+        
+    
+    
+                marker_4e5867ceda080323714808e3eff792a2.setIcon(icon_ef10ae1110e149e6a22e12892ec75bbd);
+            
+    
+            var marker_7bacb01114e6cb3d1a52f5d766fd858c = L.marker(
+                [12.9291, 77.6251],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5f1e24565039222480901531d4bccabc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0dc4f216ba85b80ae3297f40c59e7ddc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_078c69ce2e7fac35e0ecfd1e62c95702 = $(`<div id="html_078c69ce2e7fac35e0ecfd1e62c95702" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:28<br>         <b>Speed:</b> 22.32 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.929099999999991,77.62510000000007" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_0dc4f216ba85b80ae3297f40c59e7ddc.setContent(html_078c69ce2e7fac35e0ecfd1e62c95702);
+            
+        
+
+        marker_7bacb01114e6cb3d1a52f5d766fd858c.bindPopup(popup_0dc4f216ba85b80ae3297f40c59e7ddc)
+        ;
+
+        
+    
+    
+                marker_7bacb01114e6cb3d1a52f5d766fd858c.setIcon(icon_5f1e24565039222480901531d4bccabc);
+            
+    
+            var marker_68f9510032f3e317b2b54034eaf90bf3 = L.marker(
+                [12.9301, 77.6261],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_cc6da044222aff82e741aa3ebd4f9ec7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0a3a9ca3550e29ae57de3abb0742ea6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_16178e4d300e1aa35ff501c03756f2c8 = $(`<div id="html_16178e4d300e1aa35ff501c03756f2c8" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:30<br>         <b>Speed:</b> 22.01 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.93009999999999,77.62610000000008" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_a0a3a9ca3550e29ae57de3abb0742ea6.setContent(html_16178e4d300e1aa35ff501c03756f2c8);
+            
+        
+
+        marker_68f9510032f3e317b2b54034eaf90bf3.bindPopup(popup_a0a3a9ca3550e29ae57de3abb0742ea6)
+        ;
+
+        
+    
+    
+                marker_68f9510032f3e317b2b54034eaf90bf3.setIcon(icon_cc6da044222aff82e741aa3ebd4f9ec7);
+            
+    
+            var marker_386dc8d3e52e18697257ef40fff9b6de = L.marker(
+                [12.9311, 77.6271],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_7ee04151871faa0d1aebd2b14b17e86e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3bbdad63d444405c19a00c5134a4c08e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4d285b5de6e73d35d5b550684acafe69 = $(`<div id="html_4d285b5de6e73d35d5b550684acafe69" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:34<br>         <b>Speed:</b> 29.66 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.93109999999999,77.62710000000008" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3bbdad63d444405c19a00c5134a4c08e.setContent(html_4d285b5de6e73d35d5b550684acafe69);
+            
+        
+
+        marker_386dc8d3e52e18697257ef40fff9b6de.bindPopup(popup_3bbdad63d444405c19a00c5134a4c08e)
+        ;
+
+        
+    
+    
+                marker_386dc8d3e52e18697257ef40fff9b6de.setIcon(icon_7ee04151871faa0d1aebd2b14b17e86e);
+            
+    
+            var marker_e7ce9f8457a3c4ef941612d978b14c67 = L.marker(
+                [12.9321, 77.6281],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_435306e029656aee6a8ed6bb863d8eb1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0efd352f77224611a185c5ef583897f1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0337e3b7a138878474bf31ddbdee576c = $(`<div id="html_0337e3b7a138878474bf31ddbdee576c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:36<br>         <b>Speed:</b> 14.81 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.93209999999999,77.62810000000009" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_0efd352f77224611a185c5ef583897f1.setContent(html_0337e3b7a138878474bf31ddbdee576c);
+            
+        
+
+        marker_e7ce9f8457a3c4ef941612d978b14c67.bindPopup(popup_0efd352f77224611a185c5ef583897f1)
+        ;
+
+        
+    
+    
+                marker_e7ce9f8457a3c4ef941612d978b14c67.setIcon(icon_435306e029656aee6a8ed6bb863d8eb1);
+            
+    
+            var marker_db4e38796820d66f08761c288634c5e9 = L.marker(
+                [12.9331, 77.6291],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_74998338a3a27b34507d38c2a0df603a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86b58d6c46f0ea410c06e42a1225c722 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4a278db6b1ff04ada0f5e06b577cc690 = $(`<div id="html_4a278db6b1ff04ada0f5e06b577cc690" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:38<br>         <b>Speed:</b> 10.57 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.933099999999989,77.6291000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_86b58d6c46f0ea410c06e42a1225c722.setContent(html_4a278db6b1ff04ada0f5e06b577cc690);
+            
+        
+
+        marker_db4e38796820d66f08761c288634c5e9.bindPopup(popup_86b58d6c46f0ea410c06e42a1225c722)
+        ;
+
+        
+    
+    
+                marker_db4e38796820d66f08761c288634c5e9.setIcon(icon_74998338a3a27b34507d38c2a0df603a);
+            
+    
+            var marker_f957b156844c7b30cc9cd9d8221206f6 = L.marker(
+                [12.9341, 77.6301],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_df84accc777787941b175c47fef41f20 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_432a8ae80e7781cc1c3f290644502a80 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7b8019a7131b363016c589fedc1772a4 = $(`<div id="html_7b8019a7131b363016c589fedc1772a4" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:40<br>         <b>Speed:</b> 18.75 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.934099999999988,77.6301000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_432a8ae80e7781cc1c3f290644502a80.setContent(html_7b8019a7131b363016c589fedc1772a4);
+            
+        
+
+        marker_f957b156844c7b30cc9cd9d8221206f6.bindPopup(popup_432a8ae80e7781cc1c3f290644502a80)
+        ;
+
+        
+    
+    
+                marker_f957b156844c7b30cc9cd9d8221206f6.setIcon(icon_df84accc777787941b175c47fef41f20);
+            
+    
+            var marker_380233d6ba5d1309081d12ce83ce6ebe = L.marker(
+                [12.9351, 77.6311],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_270a9ceb849532448e309d1ece23b0cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bebce65267221112eaeab7433f192dc8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_827ff7d08862c6dc5f01d71d9b83e622 = $(`<div id="html_827ff7d08862c6dc5f01d71d9b83e622" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:42<br>         <b>Speed:</b> 16.42 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.935099999999988,77.6311000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_bebce65267221112eaeab7433f192dc8.setContent(html_827ff7d08862c6dc5f01d71d9b83e622);
+            
+        
+
+        marker_380233d6ba5d1309081d12ce83ce6ebe.bindPopup(popup_bebce65267221112eaeab7433f192dc8)
+        ;
+
+        
+    
+    
+                marker_380233d6ba5d1309081d12ce83ce6ebe.setIcon(icon_270a9ceb849532448e309d1ece23b0cb);
+            
+    
+            var marker_27f77df7678da9642da45fa985531a5e = L.marker(
+                [12.9361, 77.6321],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_43a92d632f1543722abd93b5cf0404f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eda04a3dc685ee82d2bba623fd9d7971 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_25e18f553ee1d4e51d7c342f91884bb2 = $(`<div id="html_25e18f553ee1d4e51d7c342f91884bb2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:45<br>         <b>Speed:</b> 23.58 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.936099999999987,77.63210000000011" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_eda04a3dc685ee82d2bba623fd9d7971.setContent(html_25e18f553ee1d4e51d7c342f91884bb2);
+            
+        
+
+        marker_27f77df7678da9642da45fa985531a5e.bindPopup(popup_eda04a3dc685ee82d2bba623fd9d7971)
+        ;
+
+        
+    
+    
+                marker_27f77df7678da9642da45fa985531a5e.setIcon(icon_43a92d632f1543722abd93b5cf0404f0);
+            
+    
+            var marker_1734f31c7c105cde2aedc5a9bce3cac4 = L.marker(
+                [12.9371, 77.6331],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_482aab595e8c076054d7893a19452d0e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4bd6a6ec103cc086a98de5e65fcf31c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cd8bb62612bcc8aeb214cf8ffb4691f7 = $(`<div id="html_cd8bb62612bcc8aeb214cf8ffb4691f7" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:47<br>         <b>Speed:</b> 22.56 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.937099999999987,77.63310000000011" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_d4bd6a6ec103cc086a98de5e65fcf31c.setContent(html_cd8bb62612bcc8aeb214cf8ffb4691f7);
+            
+        
+
+        marker_1734f31c7c105cde2aedc5a9bce3cac4.bindPopup(popup_d4bd6a6ec103cc086a98de5e65fcf31c)
+        ;
+
+        
+    
+    
+                marker_1734f31c7c105cde2aedc5a9bce3cac4.setIcon(icon_482aab595e8c076054d7893a19452d0e);
+            
+    
+            var marker_f15ad6c901c5c702eafcab5b7098b123 = L.marker(
+                [12.9381, 77.6341],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b17b1ad7522ee59b8580f15c2125e9f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2451896fe6c1511625e742a57a57503a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aa9a3e2d143074b96df0992c678938a9 = $(`<div id="html_aa9a3e2d143074b96df0992c678938a9" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:49<br>         <b>Speed:</b> 22.84 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.938099999999986,77.63410000000012" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_2451896fe6c1511625e742a57a57503a.setContent(html_aa9a3e2d143074b96df0992c678938a9);
+            
+        
+
+        marker_f15ad6c901c5c702eafcab5b7098b123.bindPopup(popup_2451896fe6c1511625e742a57a57503a)
+        ;
+
+        
+    
+    
+                marker_f15ad6c901c5c702eafcab5b7098b123.setIcon(icon_b17b1ad7522ee59b8580f15c2125e9f4);
+            
+    
+            var marker_a50ddcf771441c7ca01a5088d8ab38fd = L.marker(
+                [12.9391, 77.6351],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_eac11b104cdc3c69f7a80465397818cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff2895d94e273c3751e57fc95c6e8ec3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_647c4d399e52273c67fbb17e421a760e = $(`<div id="html_647c4d399e52273c67fbb17e421a760e" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:52<br>         <b>Speed:</b> 16.87 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.939099999999986,77.63510000000012" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ff2895d94e273c3751e57fc95c6e8ec3.setContent(html_647c4d399e52273c67fbb17e421a760e);
+            
+        
+
+        marker_a50ddcf771441c7ca01a5088d8ab38fd.bindPopup(popup_ff2895d94e273c3751e57fc95c6e8ec3)
+        ;
+
+        
+    
+    
+                marker_a50ddcf771441c7ca01a5088d8ab38fd.setIcon(icon_eac11b104cdc3c69f7a80465397818cd);
+            
+    
+            var marker_6d9e7a03204497b3f722c55037c63c3a = L.marker(
+                [12.9401, 77.6361],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_01bf2e8c8739340b3a3e9cfaf38283e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6bec2b10d7f2ddbc662657337c647b84 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c4cccc0421a6624ba01bea728b63d78f = $(`<div id="html_c4cccc0421a6624ba01bea728b63d78f" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:54<br>         <b>Speed:</b> 27.96 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.940099999999985,77.63610000000013" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6bec2b10d7f2ddbc662657337c647b84.setContent(html_c4cccc0421a6624ba01bea728b63d78f);
+            
+        
+
+        marker_6d9e7a03204497b3f722c55037c63c3a.bindPopup(popup_6bec2b10d7f2ddbc662657337c647b84)
+        ;
+
+        
+    
+    
+                marker_6d9e7a03204497b3f722c55037c63c3a.setIcon(icon_01bf2e8c8739340b3a3e9cfaf38283e6);
+            
+    
+            var marker_deec54425324841d49cf5b77c5716c88 = L.marker(
+                [12.9411, 77.6371],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b8ea440e234c479785afa82da920702e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c187215f18b205bcea87245e2e4ed663 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1f462be49647c72c001ab4124c59d96c = $(`<div id="html_1f462be49647c72c001ab4124c59d96c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:57<br>         <b>Speed:</b> 12.12 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.941099999999985,77.63710000000013" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_c187215f18b205bcea87245e2e4ed663.setContent(html_1f462be49647c72c001ab4124c59d96c);
+            
+        
+
+        marker_deec54425324841d49cf5b77c5716c88.bindPopup(popup_c187215f18b205bcea87245e2e4ed663)
+        ;
+
+        
+    
+    
+                marker_deec54425324841d49cf5b77c5716c88.setIcon(icon_b8ea440e234c479785afa82da920702e);
+            
+    
+            var marker_e3e1d0b310c4f73405f56f0b32d792c9 = L.marker(
+                [12.9421, 77.6381],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b6389e68e4270a6e40369626b77ac8a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24c02955e57de28d28535e0f213ccfe5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_54b343d7855d826d7c2e2b2e4776b16c = $(`<div id="html_54b343d7855d826d7c2e2b2e4776b16c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:02:59<br>         <b>Speed:</b> 11.51 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.942099999999984,77.63810000000014" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_24c02955e57de28d28535e0f213ccfe5.setContent(html_54b343d7855d826d7c2e2b2e4776b16c);
+            
+        
+
+        marker_e3e1d0b310c4f73405f56f0b32d792c9.bindPopup(popup_24c02955e57de28d28535e0f213ccfe5)
+        ;
+
+        
+    
+    
+                marker_e3e1d0b310c4f73405f56f0b32d792c9.setIcon(icon_b6389e68e4270a6e40369626b77ac8a3);
+            
+    
+            var marker_a1c966fdf1b20a84c0c3c963638d3f31 = L.marker(
+                [12.9431, 77.6391],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_c03a3924568c3f80f2cd250ab4f9af35 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eaf1e52b22bb828a2ef9f118fba902e1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a8f546e64dc778ca3535aa4809433071 = $(`<div id="html_a8f546e64dc778ca3535aa4809433071" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:03:01<br>         <b>Speed:</b> 28.17 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.943099999999983,77.63910000000014" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_eaf1e52b22bb828a2ef9f118fba902e1.setContent(html_a8f546e64dc778ca3535aa4809433071);
+            
+        
+
+        marker_a1c966fdf1b20a84c0c3c963638d3f31.bindPopup(popup_eaf1e52b22bb828a2ef9f118fba902e1)
+        ;
+
+        
+    
+    
+                marker_a1c966fdf1b20a84c0c3c963638d3f31.setIcon(icon_c03a3924568c3f80f2cd250ab4f9af35);
+            
+    
+            var marker_31d4285738b37d7f61d6d07b5a45d692 = L.marker(
+                [12.9441, 77.6401],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_06e2755a9cbfbf5c3aae26c74850cfa1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4b733d82c2fc84e527efd2af0dc2ca80 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1eccf69b2c7255ad379a7461d87ab422 = $(`<div id="html_1eccf69b2c7255ad379a7461d87ab422" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:03:03<br>         <b>Speed:</b> 11.04 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.944099999999983,77.64010000000015" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_4b733d82c2fc84e527efd2af0dc2ca80.setContent(html_1eccf69b2c7255ad379a7461d87ab422);
+            
+        
+
+        marker_31d4285738b37d7f61d6d07b5a45d692.bindPopup(popup_4b733d82c2fc84e527efd2af0dc2ca80)
+        ;
+
+        
+    
+    
+                marker_31d4285738b37d7f61d6d07b5a45d692.setIcon(icon_06e2755a9cbfbf5c3aae26c74850cfa1);
+            
+    
+            var marker_492c3dc7dc4e623185ced9bda4f96194 = L.marker(
+                [12.914055, 77.610085],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_029ca8f389720e5173958a44ed0cb789 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebeed694c21dea3efebb2f539a9caa77 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0518e7586bdf37699803f0e45f0faef2 = $(`<div id="html_0518e7586bdf37699803f0e45f0faef2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:11<br>         <b>Speed:</b> 0.27 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.91405477351991,77.61008474277466" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ebeed694c21dea3efebb2f539a9caa77.setContent(html_0518e7586bdf37699803f0e45f0faef2);
+            
+        
+
+        marker_492c3dc7dc4e623185ced9bda4f96194.bindPopup(popup_ebeed694c21dea3efebb2f539a9caa77)
+        ;
+
+        
+    
+    
+                marker_492c3dc7dc4e623185ced9bda4f96194.setIcon(icon_029ca8f389720e5173958a44ed0cb789);
+            
+    
+            var marker_a6f25c037ff8a66c318a3a531d20b0a9 = L.marker(
+                [12.914046, 77.61],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_a0ace515e8010467c2265e1b31f2b86a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_17bb413786ae0ec896bf387494a39cdc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_829b0647d6c6f8716381a5c8d10114ea = $(`<div id="html_829b0647d6c6f8716381a5c8d10114ea" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:11<br>         <b>Speed:</b> 0.49 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914046482080346,77.61000028604177" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_17bb413786ae0ec896bf387494a39cdc.setContent(html_829b0647d6c6f8716381a5c8d10114ea);
+            
+        
+
+        marker_a6f25c037ff8a66c318a3a531d20b0a9.bindPopup(popup_17bb413786ae0ec896bf387494a39cdc)
+        ;
+
+        
+    
+    
+                marker_a6f25c037ff8a66c318a3a531d20b0a9.setIcon(icon_a0ace515e8010467c2265e1b31f2b86a);
+            
+    
+            var marker_2ab4833047c27d53094860a05bd95bf8 = L.marker(
+                [12.914028, 77.610141],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_c15f57f642b83a83afce307b93cd4115 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fe6fb1d3ee9f7e9c9f56efaeb2433e8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d0377d785dfc02b74cda49b4d5f55a3e = $(`<div id="html_d0377d785dfc02b74cda49b4d5f55a3e" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:11<br>         <b>Speed:</b> 0.1 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914027863210888,77.61014076878016" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_5fe6fb1d3ee9f7e9c9f56efaeb2433e8.setContent(html_d0377d785dfc02b74cda49b4d5f55a3e);
+            
+        
+
+        marker_2ab4833047c27d53094860a05bd95bf8.bindPopup(popup_5fe6fb1d3ee9f7e9c9f56efaeb2433e8)
+        ;
+
+        
+    
+    
+                marker_2ab4833047c27d53094860a05bd95bf8.setIcon(icon_c15f57f642b83a83afce307b93cd4115);
+            
+    
+            var marker_535949111cea2aa7d3d8c6ab86e496c0 = L.marker(
+                [12.914105, 77.610013],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_4f70d1dbba21e7c5fa92ab941c43e712 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e67aa07ae1670b7a5300750d275598c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5ceaf8225324476be1ae6350bc4e696c = $(`<div id="html_5ceaf8225324476be1ae6350bc4e696c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:12<br>         <b>Speed:</b> 0.45 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914104895645753,77.61001265510484" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_9e67aa07ae1670b7a5300750d275598c.setContent(html_5ceaf8225324476be1ae6350bc4e696c);
+            
+        
+
+        marker_535949111cea2aa7d3d8c6ab86e496c0.bindPopup(popup_9e67aa07ae1670b7a5300750d275598c)
+        ;
+
+        
+    
+    
+                marker_535949111cea2aa7d3d8c6ab86e496c0.setIcon(icon_4f70d1dbba21e7c5fa92ab941c43e712);
+            
+    
+            var marker_f70b0a1de63a1616a1aafbd81154a222 = L.marker(
+                [12.914002, 77.610129],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_0a960b8286a7b30915daede26908fa16 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6c8bb9655aebf989d4416073786ff62a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bc114acb50f9135e66f925ae7c14961f = $(`<div id="html_bc114acb50f9135e66f925ae7c14961f" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:12<br>         <b>Speed:</b> 0.24 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914001555741885,77.61012896055321" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6c8bb9655aebf989d4416073786ff62a.setContent(html_bc114acb50f9135e66f925ae7c14961f);
+            
+        
+
+        marker_f70b0a1de63a1616a1aafbd81154a222.bindPopup(popup_6c8bb9655aebf989d4416073786ff62a)
+        ;
+
+        
+    
+    
+                marker_f70b0a1de63a1616a1aafbd81154a222.setIcon(icon_0a960b8286a7b30915daede26908fa16);
+            
+    
+            var marker_3bc5b30ac0b783111ebc08ebea366743 = L.marker(
+                [12.914148, 77.610062],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_792e77da129247b4f49b3d1a277a56e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09a7a610b30b9c6b8d02f3f5b3018b9f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a5a18ac3cd152e474325c4c039a47369 = $(`<div id="html_a5a18ac3cd152e474325c4c039a47369" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:13<br>         <b>Speed:</b> 0.08 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914147674474329,77.61006245835534" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_09a7a610b30b9c6b8d02f3f5b3018b9f.setContent(html_a5a18ac3cd152e474325c4c039a47369);
+            
+        
+
+        marker_3bc5b30ac0b783111ebc08ebea366743.bindPopup(popup_09a7a610b30b9c6b8d02f3f5b3018b9f)
+        ;
+
+        
+    
+    
+                marker_3bc5b30ac0b783111ebc08ebea366743.setIcon(icon_792e77da129247b4f49b3d1a277a56e4);
+            
+    
+            var marker_aba246353762cdcddf4e9611130db120 = L.marker(
+                [12.914003, 77.610178],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_25199eff80cda33a1fa01cfd375bda26 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2fe83c06668c6d82ba470d0460703ae1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e189919f2fab1faa1ac5506bab2c8fe9 = $(`<div id="html_e189919f2fab1faa1ac5506bab2c8fe9" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:13<br>         <b>Speed:</b> 0.31 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914002603864274,77.61017846187235" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_2fe83c06668c6d82ba470d0460703ae1.setContent(html_e189919f2fab1faa1ac5506bab2c8fe9);
+            
+        
+
+        marker_aba246353762cdcddf4e9611130db120.bindPopup(popup_2fe83c06668c6d82ba470d0460703ae1)
+        ;
+
+        
+    
+    
+                marker_aba246353762cdcddf4e9611130db120.setIcon(icon_25199eff80cda33a1fa01cfd375bda26);
+            
+    
+            var marker_dde3ac0ed26ea33ae189edb4b73c1397 = L.marker(
+                [12.914172, 77.610091],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_db55c1f0f3fbafe45f484ce167e75d9b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6717f1e17314318e9df341dfe63855f7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2bd5032bb96c092b73a6004c0e55dd95 = $(`<div id="html_2bd5032bb96c092b73a6004c0e55dd95" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:13<br>         <b>Speed:</b> 0.19 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914171579826025,77.61009087321777" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6717f1e17314318e9df341dfe63855f7.setContent(html_2bd5032bb96c092b73a6004c0e55dd95);
+            
+        
+
+        marker_dde3ac0ed26ea33ae189edb4b73c1397.bindPopup(popup_6717f1e17314318e9df341dfe63855f7)
+        ;
+
+        
+    
+    
+                marker_dde3ac0ed26ea33ae189edb4b73c1397.setIcon(icon_db55c1f0f3fbafe45f484ce167e75d9b);
+            
+    
+            var marker_30fe1aed789d8cb211679b265fe1027e = L.marker(
+                [12.9161, 77.6101],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_e6f126209b8be37db89e84418c5ebf77 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_111608ccc7320c5d6aa7ab5620110dff = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_32da7381140ae2bfe94795e75af6023b = $(`<div id="html_32da7381140ae2bfe94795e75af6023b" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:14<br>         <b>Speed:</b> 34.8 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.9161,77.6101" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_111608ccc7320c5d6aa7ab5620110dff.setContent(html_32da7381140ae2bfe94795e75af6023b);
+            
+        
+
+        marker_30fe1aed789d8cb211679b265fe1027e.bindPopup(popup_111608ccc7320c5d6aa7ab5620110dff)
+        ;
+
+        
+    
+    
+                marker_30fe1aed789d8cb211679b265fe1027e.setIcon(icon_e6f126209b8be37db89e84418c5ebf77);
+            
+    
+            var marker_3a08afe5879c3b99b58bc13f1d5f41ba = L.marker(
+                [12.91607, 77.610447],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_fabbed656b115a6950180004a0200505 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c94c26222ee32cef21b357321509c97b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b401751053a6f086020d6377370c9fc3 = $(`<div id="html_b401751053a6f086020d6377370c9fc3" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:14<br>         <b>Speed:</b> 25.38 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.916069615506023,77.61044729635533" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_c94c26222ee32cef21b357321509c97b.setContent(html_b401751053a6f086020d6377370c9fc3);
+            
+        
+
+        marker_3a08afe5879c3b99b58bc13f1d5f41ba.bindPopup(popup_c94c26222ee32cef21b357321509c97b)
+        ;
+
+        
+    
+    
+                marker_3a08afe5879c3b99b58bc13f1d5f41ba.setIcon(icon_fabbed656b115a6950180004a0200505);
+            
+    
+            var marker_7c897e886dddd984035c0ea89d952bb0 = L.marker(
+                [12.915979, 77.610784],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_88b1f6cceb71e455e604b11ec48227b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6bcae96f07bb517519d8e7464e5766f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2e9aa9c51f4f732d302621ffd0b5feab = $(`<div id="html_2e9aa9c51f4f732d302621ffd0b5feab" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:15<br>         <b>Speed:</b> 28.0 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915979385241572,77.61078404028666" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_b6bcae96f07bb517519d8e7464e5766f.setContent(html_2e9aa9c51f4f732d302621ffd0b5feab);
+            
+        
+
+        marker_7c897e886dddd984035c0ea89d952bb0.bindPopup(popup_b6bcae96f07bb517519d8e7464e5766f)
+        ;
+
+        
+    
+    
+                marker_7c897e886dddd984035c0ea89d952bb0.setIcon(icon_88b1f6cceb71e455e604b11ec48227b6);
+            
+    
+            var marker_fac9754dfbb23a3cfa16de702eaf943a = L.marker(
+                [12.915832, 77.6111],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f6add642de29313307963c63eb808a96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_436047fe67ab4de48b92aa64562bd1e2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_80c23dc1001ea3e256dcbeb7b0404281 = $(`<div id="html_80c23dc1001ea3e256dcbeb7b0404281" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:15<br>         <b>Speed:</b> 22.45 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915832050807568,77.61110000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_436047fe67ab4de48b92aa64562bd1e2.setContent(html_80c23dc1001ea3e256dcbeb7b0404281);
+            
+        
+
+        marker_fac9754dfbb23a3cfa16de702eaf943a.bindPopup(popup_436047fe67ab4de48b92aa64562bd1e2)
+        ;
+
+        
+    
+    
+                marker_fac9754dfbb23a3cfa16de702eaf943a.setIcon(icon_f6add642de29313307963c63eb808a96);
+            
+    
+            var marker_77623630e96f7d2b1df2ec05df6a427e = L.marker(
+                [12.915632, 77.611386],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_e21fdd2054b1dce5753822a1eb25b161 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7456038c94b7a2d79045398d0b4f7a46 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_122b45676b24533037c461eb73b0d3ea = $(`<div id="html_122b45676b24533037c461eb73b0d3ea" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:15<br>         <b>Speed:</b> 36.26 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915632088886237,77.61138557521937" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_7456038c94b7a2d79045398d0b4f7a46.setContent(html_122b45676b24533037c461eb73b0d3ea);
+            
+        
+
+        marker_77623630e96f7d2b1df2ec05df6a427e.bindPopup(popup_7456038c94b7a2d79045398d0b4f7a46)
+        ;
+
+        
+    
+    
+                marker_77623630e96f7d2b1df2ec05df6a427e.setIcon(icon_e21fdd2054b1dce5753822a1eb25b161);
+            
+    
+            var marker_a3944bc24e5b6d225b69dd98f36afb8c = L.marker(
+                [12.915386, 77.611632],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_e6117e1d21310a7dd021975dd84c6f21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_238fcf063529b09d84aa0ee4a90a0720 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d511b087d3ffe22394d93251a4435974 = $(`<div id="html_d511b087d3ffe22394d93251a4435974" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:16<br>         <b>Speed:</b> 25.15 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915385575219373,77.61163208888624" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_238fcf063529b09d84aa0ee4a90a0720.setContent(html_d511b087d3ffe22394d93251a4435974);
+            
+        
+
+        marker_a3944bc24e5b6d225b69dd98f36afb8c.bindPopup(popup_238fcf063529b09d84aa0ee4a90a0720)
+        ;
+
+        
+    
+    
+                marker_a3944bc24e5b6d225b69dd98f36afb8c.setIcon(icon_e6117e1d21310a7dd021975dd84c6f21);
+            
+    
+            var marker_902e60d0799970db7f0114e1f5986f34 = L.marker(
+                [12.9151, 77.611832],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_6f7de65c78f957b464e6d57d9dfd34b5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_310be0bd4af162eec4b754930b76b7f2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ade71ec4f176eec7f0a1214714ddfa0b = $(`<div id="html_ade71ec4f176eec7f0a1214714ddfa0b" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:16<br>         <b>Speed:</b> 22.28 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915099999999999,77.61183205080758" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_310be0bd4af162eec4b754930b76b7f2.setContent(html_ade71ec4f176eec7f0a1214714ddfa0b);
+            
+        
+
+        marker_902e60d0799970db7f0114e1f5986f34.bindPopup(popup_310be0bd4af162eec4b754930b76b7f2)
+        ;
+
+        
+    
+    
+                marker_902e60d0799970db7f0114e1f5986f34.setIcon(icon_6f7de65c78f957b464e6d57d9dfd34b5);
+            
+    
+            var marker_64557265ea802a974c9ffc4a432bbcd7 = L.marker(
+                [12.914784, 77.611979],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f214570c7cff91f03888f70c5f36ebcf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71aa34a51a4678e0d8c79da8af33c6bb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fb7aa2c330822aa64f9816e782eb9182 = $(`<div id="html_fb7aa2c330822aa64f9816e782eb9182" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:17<br>         <b>Speed:</b> 34.27 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914784040286651,77.61197938524157" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_71aa34a51a4678e0d8c79da8af33c6bb.setContent(html_fb7aa2c330822aa64f9816e782eb9182);
+            
+        
+
+        marker_64557265ea802a974c9ffc4a432bbcd7.bindPopup(popup_71aa34a51a4678e0d8c79da8af33c6bb)
+        ;
+
+        
+    
+    
+                marker_64557265ea802a974c9ffc4a432bbcd7.setIcon(icon_f214570c7cff91f03888f70c5f36ebcf);
+            
+    
+            var marker_560d29c76767bbd4ea50da951f988d55 = L.marker(
+                [12.9151, 77.6111],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_7769ce7b9e6e73e24198d05dc4f5513c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c93b7477d062008371b34ac8114585af = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f0a0b422c60a39622e781745e197b491 = $(`<div id="html_f0a0b422c60a39622e781745e197b491" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:17<br>         <b>Speed:</b> 13.06 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915099999999999,77.61110000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_c93b7477d062008371b34ac8114585af.setContent(html_f0a0b422c60a39622e781745e197b491);
+            
+        
+
+        marker_560d29c76767bbd4ea50da951f988d55.bindPopup(popup_c93b7477d062008371b34ac8114585af)
+        ;
+
+        
+    
+    
+                marker_560d29c76767bbd4ea50da951f988d55.setIcon(icon_7769ce7b9e6e73e24198d05dc4f5513c);
+            
+    
+            var marker_cd0a7bb309a4618fa8fbf385f9b016d5 = L.marker(
+                [12.9161, 77.6121],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_c9a6fdc6f445f7ba31fc99fdc5d966a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea1b28efa89af306f05534f36a991942 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c525d8ff0a6e1ab1a1c964217d0410f0 = $(`<div id="html_c525d8ff0a6e1ab1a1c964217d0410f0" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:18<br>         <b>Speed:</b> 25.96 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.916099999999998,77.61210000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ea1b28efa89af306f05534f36a991942.setContent(html_c525d8ff0a6e1ab1a1c964217d0410f0);
+            
+        
+
+        marker_cd0a7bb309a4618fa8fbf385f9b016d5.bindPopup(popup_ea1b28efa89af306f05534f36a991942)
+        ;
+
+        
+    
+    
+                marker_cd0a7bb309a4618fa8fbf385f9b016d5.setIcon(icon_c9a6fdc6f445f7ba31fc99fdc5d966a7);
+            
+    
+            var marker_54a7322755182ff8a9e6884651f1c5b3 = L.marker(
+                [12.9171, 77.6131],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_c43383fb4db140063b002d5b955199dd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b82e5bab6bfd272d423d228f5a216f6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_70fa18db485278654474b3f6b809260c = $(`<div id="html_70fa18db485278654474b3f6b809260c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:18<br>         <b>Speed:</b> 25.1 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.917099999999998,77.61310000000002" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_8b82e5bab6bfd272d423d228f5a216f6.setContent(html_70fa18db485278654474b3f6b809260c);
+            
+        
+
+        marker_54a7322755182ff8a9e6884651f1c5b3.bindPopup(popup_8b82e5bab6bfd272d423d228f5a216f6)
+        ;
+
+        
+    
+    
+                marker_54a7322755182ff8a9e6884651f1c5b3.setIcon(icon_c43383fb4db140063b002d5b955199dd);
+            
+    
+            var marker_a17e8ef833b7cde1cf9ce91ec683054d = L.marker(
+                [12.9181, 77.6141],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f85e16b6237ede969c6ead067fb9bef6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c31dcc7c7a5f15186c517e263bc01ae8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_efa4a962c3ac483242882b574c921cff = $(`<div id="html_efa4a962c3ac483242882b574c921cff" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:19<br>         <b>Speed:</b> 19.21 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.918099999999997,77.61410000000002" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_c31dcc7c7a5f15186c517e263bc01ae8.setContent(html_efa4a962c3ac483242882b574c921cff);
+            
+        
+
+        marker_a17e8ef833b7cde1cf9ce91ec683054d.bindPopup(popup_c31dcc7c7a5f15186c517e263bc01ae8)
+        ;
+
+        
+    
+    
+                marker_a17e8ef833b7cde1cf9ce91ec683054d.setIcon(icon_f85e16b6237ede969c6ead067fb9bef6);
+            
+    
+            var marker_b9170a25d66f684f3dbfd26754bc665c = L.marker(
+                [12.9191, 77.6151],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_b43fb17bf29325b4f5b0f7a09b19af62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e93d566d34ab30d7daf02d74374ea048 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f781beb2bc29c506b5de38867f5509e6 = $(`<div id="html_f781beb2bc29c506b5de38867f5509e6" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:19<br>         <b>Speed:</b> 10.68 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.919099999999997,77.61510000000003" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_e93d566d34ab30d7daf02d74374ea048.setContent(html_f781beb2bc29c506b5de38867f5509e6);
+            
+        
+
+        marker_b9170a25d66f684f3dbfd26754bc665c.bindPopup(popup_e93d566d34ab30d7daf02d74374ea048)
+        ;
+
+        
+    
+    
+                marker_b9170a25d66f684f3dbfd26754bc665c.setIcon(icon_b43fb17bf29325b4f5b0f7a09b19af62);
+            
+    
+            var marker_41c707a96a35448d337c16e73ce995ed = L.marker(
+                [12.9201, 77.6161],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_2cb6faa467d3c3d5aee7ace6c5923eef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9af3675b2e6c0d74cea96ccca650944 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f99c62d999e4eb868252f31fb54c97b3 = $(`<div id="html_f99c62d999e4eb868252f31fb54c97b3" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:19<br>         <b>Speed:</b> 22.03 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.920099999999996,77.61610000000003" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_c9af3675b2e6c0d74cea96ccca650944.setContent(html_f99c62d999e4eb868252f31fb54c97b3);
+            
+        
+
+        marker_41c707a96a35448d337c16e73ce995ed.bindPopup(popup_c9af3675b2e6c0d74cea96ccca650944)
+        ;
+
+        
+    
+    
+                marker_41c707a96a35448d337c16e73ce995ed.setIcon(icon_2cb6faa467d3c3d5aee7ace6c5923eef);
+            
+    
+            var marker_aeaf92f896e1695c6ef2715de976177e = L.marker(
+                [12.9211, 77.6171],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_a8bfdfe4dbabfe09945d09578facb07b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d403e5dc67ebdc065005af89d300a159 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e784b53010a938e38894fcdc9329bb3c = $(`<div id="html_e784b53010a938e38894fcdc9329bb3c" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:20<br>         <b>Speed:</b> 28.69 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.921099999999996,77.61710000000004" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_d403e5dc67ebdc065005af89d300a159.setContent(html_e784b53010a938e38894fcdc9329bb3c);
+            
+        
+
+        marker_aeaf92f896e1695c6ef2715de976177e.bindPopup(popup_d403e5dc67ebdc065005af89d300a159)
+        ;
+
+        
+    
+    
+                marker_aeaf92f896e1695c6ef2715de976177e.setIcon(icon_a8bfdfe4dbabfe09945d09578facb07b);
+            
+    
+            var marker_1b405ffb44fcbc643a92b65d5338f41d = L.marker(
+                [12.9221, 77.6181],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_fb063aec15abf4367767c22f9cf3671b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_084d4caaa553d1bb38620030bd20bdd5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bceb48c1a01fbdd0c0dcd9f0e02a2173 = $(`<div id="html_bceb48c1a01fbdd0c0dcd9f0e02a2173" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:20<br>         <b>Speed:</b> 24.34 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.922099999999995,77.61810000000004" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_084d4caaa553d1bb38620030bd20bdd5.setContent(html_bceb48c1a01fbdd0c0dcd9f0e02a2173);
+            
+        
+
+        marker_1b405ffb44fcbc643a92b65d5338f41d.bindPopup(popup_084d4caaa553d1bb38620030bd20bdd5)
+        ;
+
+        
+    
+    
+                marker_1b405ffb44fcbc643a92b65d5338f41d.setIcon(icon_fb063aec15abf4367767c22f9cf3671b);
+            
+    
+            var marker_a35dcd090773bdc7a499daf0b53888bb = L.marker(
+                [12.91668, 77.614213],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_367eb7ddf867f9480d82917e03ec08aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e4c1fec0e5add54793129b24a1e3381d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b31ade1173e08ffa55ac2c57c95a4c36 = $(`<div id="html_b31ade1173e08ffa55ac2c57c95a4c36" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:21<br>         <b>Speed:</b> 70.08 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.916680062920157,77.61421288948995" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_e4c1fec0e5add54793129b24a1e3381d.setContent(html_b31ade1173e08ffa55ac2c57c95a4c36);
+            
+        
+
+        marker_a35dcd090773bdc7a499daf0b53888bb.bindPopup(popup_e4c1fec0e5add54793129b24a1e3381d)
+        ;
+
+        
+    
+    
+                marker_a35dcd090773bdc7a499daf0b53888bb.setIcon(icon_367eb7ddf867f9480d82917e03ec08aa);
+            
+    
+            var marker_07cea25ec2c085438cece0b0282148a4 = L.marker(
+                [12.919017, 77.618914],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_8932dd827627b24172af5471197137ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1648df01df420934171bb9a576644e66 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6405e144b7e474514a45627e861d514d = $(`<div id="html_6405e144b7e474514a45627e861d514d" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:21<br>         <b>Speed:</b> 83.61 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.919017168270823,77.61891408117957" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_1648df01df420934171bb9a576644e66.setContent(html_6405e144b7e474514a45627e861d514d);
+            
+        
+
+        marker_07cea25ec2c085438cece0b0282148a4.bindPopup(popup_1648df01df420934171bb9a576644e66)
+        ;
+
+        
+    
+    
+                marker_07cea25ec2c085438cece0b0282148a4.setIcon(icon_8932dd827627b24172af5471197137ed);
+            
+    
+            var marker_4652c30a6f254139534febebb3925186 = L.marker(
+                [12.922387, 77.622634],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_cc6c4e46e5d4d2849e67815922d99160 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08ba0bb487448becaebcbe2d3cbaf975 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9a44bab2aa116112834c111e3a23bcae = $(`<div id="html_9a44bab2aa116112834c111e3a23bcae" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:21<br>         <b>Speed:</b> 70.95 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.922386544049992,77.62263374195906" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_08ba0bb487448becaebcbe2d3cbaf975.setContent(html_9a44bab2aa116112834c111e3a23bcae);
+            
+        
+
+        marker_4652c30a6f254139534febebb3925186.bindPopup(popup_08ba0bb487448becaebcbe2d3cbaf975)
+        ;
+
+        
+    
+    
+                marker_4652c30a6f254139534febebb3925186.setIcon(icon_cc6c4e46e5d4d2849e67815922d99160);
+            
+    
+            var marker_c981aaed6d331e20fb0393c632ca9c1d = L.marker(
+                [12.927057, 77.627597],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_3ae12867d100af7ec5cc19687b775491 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d937f5510a720878d93ccdcd85c3c96d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fa97e11c0ed6eda5abeb0609a4dbe36b = $(`<div id="html_fa97e11c0ed6eda5abeb0609a4dbe36b" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:22<br>         <b>Speed:</b> 61.62 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.927056540470558,77.62759708759805" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_d937f5510a720878d93ccdcd85c3c96d.setContent(html_fa97e11c0ed6eda5abeb0609a4dbe36b);
+            
+        
+
+        marker_c981aaed6d331e20fb0393c632ca9c1d.bindPopup(popup_d937f5510a720878d93ccdcd85c3c96d)
+        ;
+
+        
+    
+    
+                marker_c981aaed6d331e20fb0393c632ca9c1d.setIcon(icon_3ae12867d100af7ec5cc19687b775491);
+            
+    
+            var marker_9d3b78dca24eef0101ecc8048da65a7e = L.marker(
+                [12.929207, 77.631174],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_140cd9e03729bacc1fb46783469e54f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b1aa521f8af3dad89294a931c16129d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6ba1a9f7f4060d87a398cb2c6976e67e = $(`<div id="html_6ba1a9f7f4060d87a398cb2c6976e67e" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:22<br>         <b>Speed:</b> 88.58 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.9292068284496,77.63117391728132" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3b1aa521f8af3dad89294a931c16129d.setContent(html_6ba1a9f7f4060d87a398cb2c6976e67e);
+            
+        
+
+        marker_9d3b78dca24eef0101ecc8048da65a7e.bindPopup(popup_3b1aa521f8af3dad89294a931c16129d)
+        ;
+
+        
+    
+    
+                marker_9d3b78dca24eef0101ecc8048da65a7e.setIcon(icon_140cd9e03729bacc1fb46783469e54f6);
+            
+    
+            var marker_32fc1fbecbfc922141344b8d49d51e0a = L.marker(
+                [12.933812, 77.635773],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5838b70e58cefa5024b1ed4493ca0136 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a3f76a18664dc14d232c5b879c37914 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e6623ac69a57b1248f7182a2ef15fe55 = $(`<div id="html_e6623ac69a57b1248f7182a2ef15fe55" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:22<br>         <b>Speed:</b> 71.7 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.933812045370551,77.63577327662142" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_4a3f76a18664dc14d232c5b879c37914.setContent(html_e6623ac69a57b1248f7182a2ef15fe55);
+            
+        
+
+        marker_32fc1fbecbfc922141344b8d49d51e0a.bindPopup(popup_4a3f76a18664dc14d232c5b879c37914)
+        ;
+
+        
+    
+    
+                marker_32fc1fbecbfc922141344b8d49d51e0a.setIcon(icon_5838b70e58cefa5024b1ed4493ca0136);
+            
+    
+            var marker_b18bb577af776b40c1a762671b14d910 = L.marker(
+                [12.937049, 77.639786],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_bd7c84adadbf1a68990a9dfd24a3beb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a570c0be2ee99a5ae81a6f1e4c7018ea = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_00e2fd1a8edc841dd8ba5f0fb8fc2b35 = $(`<div id="html_00e2fd1a8edc841dd8ba5f0fb8fc2b35" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:23<br>         <b>Speed:</b> 68.1 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.937048810353174,77.63978647918766" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_a570c0be2ee99a5ae81a6f1e4c7018ea.setContent(html_00e2fd1a8edc841dd8ba5f0fb8fc2b35);
+            
+        
+
+        marker_b18bb577af776b40c1a762671b14d910.bindPopup(popup_a570c0be2ee99a5ae81a6f1e4c7018ea)
+        ;
+
+        
+    
+    
+                marker_b18bb577af776b40c1a762671b14d910.setIcon(icon_bd7c84adadbf1a68990a9dfd24a3beb7);
+            
+    
+            var marker_896d03e97cbe2591fa1c501236773f1e = L.marker(
+                [12.939635, 77.641939],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_da57f5edeec347fb1b67ec38e3d58cd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_36e60880206e63d2e4b1ad7b14675e7c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3f5a7f4e8bd9557e107e74139e87f4ad = $(`<div id="html_3f5a7f4e8bd9557e107e74139e87f4ad" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:04:23<br>         <b>Speed:</b> 72.78 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.939635183055982,77.64193885248149" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_36e60880206e63d2e4b1ad7b14675e7c.setContent(html_3f5a7f4e8bd9557e107e74139e87f4ad);
+            
+        
+
+        marker_896d03e97cbe2591fa1c501236773f1e.bindPopup(popup_36e60880206e63d2e4b1ad7b14675e7c)
+        ;
+
+        
+    
+    
+                marker_896d03e97cbe2591fa1c501236773f1e.setIcon(icon_da57f5edeec347fb1b67ec38e3d58cd3);
+            
+    
+            var marker_7c15ac6e1723748be7a452856b604976 = L.marker(
+                [12.914075, 77.610193],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_c1f34bf178c33f0f718c36efce7604bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5c2edb40ddf096c1e0ad744ab6dc4583 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cd826dabf05bde5b8490e178150ab3b9 = $(`<div id="html_cd826dabf05bde5b8490e178150ab3b9" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:48<br>         <b>Speed:</b> 0.37 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914074983269996,77.61019258863587" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_5c2edb40ddf096c1e0ad744ab6dc4583.setContent(html_cd826dabf05bde5b8490e178150ab3b9);
+            
+        
+
+        marker_7c15ac6e1723748be7a452856b604976.bindPopup(popup_5c2edb40ddf096c1e0ad744ab6dc4583)
+        ;
+
+        
+    
+    
+                marker_7c15ac6e1723748be7a452856b604976.setIcon(icon_c1f34bf178c33f0f718c36efce7604bb);
+            
+    
+            var marker_ded0573588c4befeb9128f9de216bdac = L.marker(
+                [12.914189, 77.610054],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_7ea81d8075115c8cb0bd5381e5d74eb8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_316f277df4d34b62960555f44edfd4f3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_46c7c7e52e1d8a0c4e105fcc1aae3bd4 = $(`<div id="html_46c7c7e52e1d8a0c4e105fcc1aae3bd4" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:49<br>         <b>Speed:</b> 0.18 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914189225199411,77.61005399583685" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_316f277df4d34b62960555f44edfd4f3.setContent(html_46c7c7e52e1d8a0c4e105fcc1aae3bd4);
+            
+        
+
+        marker_ded0573588c4befeb9128f9de216bdac.bindPopup(popup_316f277df4d34b62960555f44edfd4f3)
+        ;
+
+        
+    
+    
+                marker_ded0573588c4befeb9128f9de216bdac.setIcon(icon_7ea81d8075115c8cb0bd5381e5d74eb8);
+            
+    
+            var marker_988711fce5c0652b78b9f3cbf9932794 = L.marker(
+                [12.91415, 77.610158],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_ee7dc0bbe55c7530e0647472e9e815fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a7d1334250c9e4ea4b1886589dbb639 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_13c9c8ada4bcc0bc113d2d66924e259d = $(`<div id="html_13c9c8ada4bcc0bc113d2d66924e259d" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:49<br>         <b>Speed:</b> 0.21 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914149509123389,77.61015777192243" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_1a7d1334250c9e4ea4b1886589dbb639.setContent(html_13c9c8ada4bcc0bc113d2d66924e259d);
+            
+        
+
+        marker_988711fce5c0652b78b9f3cbf9932794.bindPopup(popup_1a7d1334250c9e4ea4b1886589dbb639)
+        ;
+
+        
+    
+    
+                marker_988711fce5c0652b78b9f3cbf9932794.setIcon(icon_ee7dc0bbe55c7530e0647472e9e815fa);
+            
+    
+            var marker_b78340fb8c5397e59c7a1ea04df21d98 = L.marker(
+                [12.914196, 77.61007],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_cdac0943ed4bc915af75b8fd53b853b1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ac708d82023ccf3bba6a1f72f0a39d2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5301bd7da69fa38f333e45b0ba15fdd2 = $(`<div id="html_5301bd7da69fa38f333e45b0ba15fdd2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:49<br>         <b>Speed:</b> 0.38 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914195520405896,77.61007004226498" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3ac708d82023ccf3bba6a1f72f0a39d2.setContent(html_5301bd7da69fa38f333e45b0ba15fdd2);
+            
+        
+
+        marker_b78340fb8c5397e59c7a1ea04df21d98.bindPopup(popup_3ac708d82023ccf3bba6a1f72f0a39d2)
+        ;
+
+        
+    
+    
+                marker_b78340fb8c5397e59c7a1ea04df21d98.setIcon(icon_cdac0943ed4bc915af75b8fd53b853b1);
+            
+    
+            var marker_3a670f628cba4e7434559cc11885b601 = L.marker(
+                [12.914036, 77.610171],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_e133f4d884f6a2740939ef260c6b198d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_529da84225a58299c9a09584fb935f7f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d5bf7ef270baed726c81108961e7cffd = $(`<div id="html_d5bf7ef270baed726c81108961e7cffd" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:50<br>         <b>Speed:</b> 0.1 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.91403608349301,77.61017071618849" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_529da84225a58299c9a09584fb935f7f.setContent(html_d5bf7ef270baed726c81108961e7cffd);
+            
+        
+
+        marker_3a670f628cba4e7434559cc11885b601.bindPopup(popup_529da84225a58299c9a09584fb935f7f)
+        ;
+
+        
+    
+    
+                marker_3a670f628cba4e7434559cc11885b601.setIcon(icon_e133f4d884f6a2740939ef260c6b198d);
+            
+    
+            var marker_92acaa28a4076d1f0e5ee39f8d8b4bfa = L.marker(
+                [12.914155, 77.610074],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_cc64c2a56c649583c8d9aa28b89172c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e62f919498d4faa38d5501c508bde31 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_75757bd8489814c33e2c6c8c1de5016f = $(`<div id="html_75757bd8489814c33e2c6c8c1de5016f" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:50<br>         <b>Speed:</b> 0.16 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914155159340755,77.6100739307538" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_1e62f919498d4faa38d5501c508bde31.setContent(html_75757bd8489814c33e2c6c8c1de5016f);
+            
+        
+
+        marker_92acaa28a4076d1f0e5ee39f8d8b4bfa.bindPopup(popup_1e62f919498d4faa38d5501c508bde31)
+        ;
+
+        
+    
+    
+                marker_92acaa28a4076d1f0e5ee39f8d8b4bfa.setIcon(icon_cc64c2a56c649583c8d9aa28b89172c8);
+            
+    
+            var marker_45deffb87f8bc47c39fc4edf27cd7255 = L.marker(
+                [12.914023, 77.610111],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_3e9b5ece39b7ed9ae5539199ef1f5c26 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85f816018b21a0aac075ba947b2b8498 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6465317890961ed1a2faa867ceaf7004 = $(`<div id="html_6465317890961ed1a2faa867ceaf7004" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:50<br>         <b>Speed:</b> 0.06 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914023127570136,77.6101113361314" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_85f816018b21a0aac075ba947b2b8498.setContent(html_6465317890961ed1a2faa867ceaf7004);
+            
+        
+
+        marker_45deffb87f8bc47c39fc4edf27cd7255.bindPopup(popup_85f816018b21a0aac075ba947b2b8498)
+        ;
+
+        
+    
+    
+                marker_45deffb87f8bc47c39fc4edf27cd7255.setIcon(icon_3e9b5ece39b7ed9ae5539199ef1f5c26);
+            
+    
+            var marker_c3b5e8407c6919aee7ed5c9fda29ccf9 = L.marker(
+                [12.914009, 77.610072],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_073b8610b0b7dafb2108816190409cad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bafad3e795026cabfb16b828747656a0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d89213c9ef3107fee9ce42ea97f5045a = $(`<div id="html_d89213c9ef3107fee9ce42ea97f5045a" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:51<br>         <b>Speed:</b> 0.17 km/h<br>         <b>Status:</b> PARKED<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914008657249084,77.6100722212502" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_bafad3e795026cabfb16b828747656a0.setContent(html_d89213c9ef3107fee9ce42ea97f5045a);
+            
+        
+
+        marker_c3b5e8407c6919aee7ed5c9fda29ccf9.bindPopup(popup_bafad3e795026cabfb16b828747656a0)
+        ;
+
+        
+    
+    
+                marker_c3b5e8407c6919aee7ed5c9fda29ccf9.setIcon(icon_073b8610b0b7dafb2108816190409cad);
+            
+    
+            var marker_1c6d165edf305763016be27be5684ecb = L.marker(
+                [12.9161, 77.6101],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_4607757fd750b2a43eadeae17167e9c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c89c4ddd2085da0e0426e90a3adaff34 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_73b711d9f8193215a9cde0654cd1b605 = $(`<div id="html_73b711d9f8193215a9cde0654cd1b605" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:51<br>         <b>Speed:</b> 21.66 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.9161,77.6101" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_c89c4ddd2085da0e0426e90a3adaff34.setContent(html_73b711d9f8193215a9cde0654cd1b605);
+            
+        
+
+        marker_1c6d165edf305763016be27be5684ecb.bindPopup(popup_c89c4ddd2085da0e0426e90a3adaff34)
+        ;
+
+        
+    
+    
+                marker_1c6d165edf305763016be27be5684ecb.setIcon(icon_4607757fd750b2a43eadeae17167e9c6);
+            
+    
+            var marker_e214178b2c473dce9fc8aee94eaa0709 = L.marker(
+                [12.91607, 77.610447],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_d05c07818d979575929a1152cb8ad040 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6855216be799c9dbd299a914aac3f1aa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7fd30e67530bd0a50e26520d1cedac10 = $(`<div id="html_7fd30e67530bd0a50e26520d1cedac10" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:52<br>         <b>Speed:</b> 27.02 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.916069615506023,77.61044729635533" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6855216be799c9dbd299a914aac3f1aa.setContent(html_7fd30e67530bd0a50e26520d1cedac10);
+            
+        
+
+        marker_e214178b2c473dce9fc8aee94eaa0709.bindPopup(popup_6855216be799c9dbd299a914aac3f1aa)
+        ;
+
+        
+    
+    
+                marker_e214178b2c473dce9fc8aee94eaa0709.setIcon(icon_d05c07818d979575929a1152cb8ad040);
+            
+    
+            var marker_98d4da837c1791b4f01be94fe0faa049 = L.marker(
+                [12.915979, 77.610784],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_1fe4699db107c66c8e2693d503335053 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4cc50d17d76ec78c7178ae44566c2c10 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4979f776366afcea95753d163130d988 = $(`<div id="html_4979f776366afcea95753d163130d988" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:52<br>         <b>Speed:</b> 31.3 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915979385241572,77.61078404028666" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_4cc50d17d76ec78c7178ae44566c2c10.setContent(html_4979f776366afcea95753d163130d988);
+            
+        
+
+        marker_98d4da837c1791b4f01be94fe0faa049.bindPopup(popup_4cc50d17d76ec78c7178ae44566c2c10)
+        ;
+
+        
+    
+    
+                marker_98d4da837c1791b4f01be94fe0faa049.setIcon(icon_1fe4699db107c66c8e2693d503335053);
+            
+    
+            var marker_0973f5c9cf4ccb7c1e29362b0d822601 = L.marker(
+                [12.915832, 77.6111],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f62e5f90d35008cc1c66acd34efeb5f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7b2a114b01599ca1e73295d7f547c043 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fb8e3be78487761783d6fba883053c8a = $(`<div id="html_fb8e3be78487761783d6fba883053c8a" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:53<br>         <b>Speed:</b> 26.2 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915832050807568,77.61110000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_7b2a114b01599ca1e73295d7f547c043.setContent(html_fb8e3be78487761783d6fba883053c8a);
+            
+        
+
+        marker_0973f5c9cf4ccb7c1e29362b0d822601.bindPopup(popup_7b2a114b01599ca1e73295d7f547c043)
+        ;
+
+        
+    
+    
+                marker_0973f5c9cf4ccb7c1e29362b0d822601.setIcon(icon_f62e5f90d35008cc1c66acd34efeb5f0);
+            
+    
+            var marker_ad09be5b674547b0a7a583657ef1b059 = L.marker(
+                [12.915632, 77.611386],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_f71422d81744b092eace533551b89bc2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e704491d65509299d57c56dd6cbb23a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_22998320be3e8cdc6d5510cb9e2cf551 = $(`<div id="html_22998320be3e8cdc6d5510cb9e2cf551" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:54<br>         <b>Speed:</b> 24.77 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915632088886237,77.61138557521937" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_5e704491d65509299d57c56dd6cbb23a.setContent(html_22998320be3e8cdc6d5510cb9e2cf551);
+            
+        
+
+        marker_ad09be5b674547b0a7a583657ef1b059.bindPopup(popup_5e704491d65509299d57c56dd6cbb23a)
+        ;
+
+        
+    
+    
+                marker_ad09be5b674547b0a7a583657ef1b059.setIcon(icon_f71422d81744b092eace533551b89bc2);
+            
+    
+            var marker_88f5b0923293b52e7c812011cb69caa9 = L.marker(
+                [12.915386, 77.611632],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_7c86062902515aa965f476deeda6b3a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_36d9a21df942b958c1d283d8acd253ef = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_deef53a2dbc38c26132a509cad67aa07 = $(`<div id="html_deef53a2dbc38c26132a509cad67aa07" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:55<br>         <b>Speed:</b> 29.7 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915385575219373,77.61163208888624" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_36d9a21df942b958c1d283d8acd253ef.setContent(html_deef53a2dbc38c26132a509cad67aa07);
+            
+        
+
+        marker_88f5b0923293b52e7c812011cb69caa9.bindPopup(popup_36d9a21df942b958c1d283d8acd253ef)
+        ;
+
+        
+    
+    
+                marker_88f5b0923293b52e7c812011cb69caa9.setIcon(icon_7c86062902515aa965f476deeda6b3a5);
+            
+    
+            var marker_498b46a4ba08fd1c585b0561433e5b16 = L.marker(
+                [12.9151, 77.611832],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_bc50b520ceb3cea2b2405a5788681636 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2843ad520c5ca5e412f74d14f05c4d60 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fb7fcb5e075c3a6ad0f07a6e56eb5fa0 = $(`<div id="html_fb7fcb5e075c3a6ad0f07a6e56eb5fa0" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:55<br>         <b>Speed:</b> 35.21 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915099999999999,77.61183205080758" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_2843ad520c5ca5e412f74d14f05c4d60.setContent(html_fb7fcb5e075c3a6ad0f07a6e56eb5fa0);
+            
+        
+
+        marker_498b46a4ba08fd1c585b0561433e5b16.bindPopup(popup_2843ad520c5ca5e412f74d14f05c4d60)
+        ;
+
+        
+    
+    
+                marker_498b46a4ba08fd1c585b0561433e5b16.setIcon(icon_bc50b520ceb3cea2b2405a5788681636);
+            
+    
+            var marker_ff9186e901fa873ba48cbc371427aa76 = L.marker(
+                [12.914784, 77.611979],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5fbb09bf46e5c2f82af85bee8f153548 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7fe3ce45a71e4120d81e87f48d4f443b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aa9d5122ff2a204038e5018024f0a68f = $(`<div id="html_aa9d5122ff2a204038e5018024f0a68f" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:56<br>         <b>Speed:</b> 29.08 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.914784040286651,77.61197938524157" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_7fe3ce45a71e4120d81e87f48d4f443b.setContent(html_aa9d5122ff2a204038e5018024f0a68f);
+            
+        
+
+        marker_ff9186e901fa873ba48cbc371427aa76.bindPopup(popup_7fe3ce45a71e4120d81e87f48d4f443b)
+        ;
+
+        
+    
+    
+                marker_ff9186e901fa873ba48cbc371427aa76.setIcon(icon_5fbb09bf46e5c2f82af85bee8f153548);
+            
+    
+            var marker_672a88feaf5080c2307842007abfeb74 = L.marker(
+                [12.9151, 77.6111],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_9a2e649c05cbe7d3748854b01be67416 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18a30124c5ab03f31ff7ca30305ac65f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ea221c0e74d9a9e55b6611ef5adaeaa2 = $(`<div id="html_ea221c0e74d9a9e55b6611ef5adaeaa2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:57<br>         <b>Speed:</b> 20.05 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.915099999999999,77.61110000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_18a30124c5ab03f31ff7ca30305ac65f.setContent(html_ea221c0e74d9a9e55b6611ef5adaeaa2);
+            
+        
+
+        marker_672a88feaf5080c2307842007abfeb74.bindPopup(popup_18a30124c5ab03f31ff7ca30305ac65f)
+        ;
+
+        
+    
+    
+                marker_672a88feaf5080c2307842007abfeb74.setIcon(icon_9a2e649c05cbe7d3748854b01be67416);
+            
+    
+            var marker_8827f2ee73d982b8134cfe476815a2d3 = L.marker(
+                [12.9161, 77.6121],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_951eacd7619cc3d3d38a609e4ff8b557 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_15abedea372091f26861017c8c492c35 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_99d5c9b634238553f4bfcb7f3b1c1d4a = $(`<div id="html_99d5c9b634238553f4bfcb7f3b1c1d4a" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:58<br>         <b>Speed:</b> 13.54 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.916099999999998,77.61210000000001" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_15abedea372091f26861017c8c492c35.setContent(html_99d5c9b634238553f4bfcb7f3b1c1d4a);
+            
+        
+
+        marker_8827f2ee73d982b8134cfe476815a2d3.bindPopup(popup_15abedea372091f26861017c8c492c35)
+        ;
+
+        
+    
+    
+                marker_8827f2ee73d982b8134cfe476815a2d3.setIcon(icon_951eacd7619cc3d3d38a609e4ff8b557);
+            
+    
+            var marker_340ba7ea9ea524556534dab9ff69e40e = L.marker(
+                [12.9171, 77.6131],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_ab4a285b2195f53473c73eb1b5f0fe81 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "ok-circle",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2a2d11895eaff5e3e941fb9a8738b8aa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ac0279ac1e6eb8c52a7407a28c969baa = $(`<div id="html_ac0279ac1e6eb8c52a7407a28c969baa" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:58<br>         <b>Speed:</b> 13.54 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> NONE<br>         <a href="https://www.google.com/maps?q=12.917099999999998,77.61310000000002" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_2a2d11895eaff5e3e941fb9a8738b8aa.setContent(html_ac0279ac1e6eb8c52a7407a28c969baa);
+            
+        
+
+        marker_340ba7ea9ea524556534dab9ff69e40e.bindPopup(popup_2a2d11895eaff5e3e941fb9a8738b8aa)
+        ;
+
+        
+    
+    
+                marker_340ba7ea9ea524556534dab9ff69e40e.setIcon(icon_ab4a285b2195f53473c73eb1b5f0fe81);
+            
+    
+            var marker_64d223b6e5d199ebc4eca1dd3aecc58f = L.marker(
+                [12.9181, 77.6141],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_6ab3806b1ee7f5e8a7c79226bf01b7b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2717374ac54fcfcb4eb31dd1f3f8e015 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_564da4cd6f017cf45fdca043879b643a = $(`<div id="html_564da4cd6f017cf45fdca043879b643a" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:06:59<br>         <b>Speed:</b> 15.48 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.918099999999997,77.61410000000002" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_2717374ac54fcfcb4eb31dd1f3f8e015.setContent(html_564da4cd6f017cf45fdca043879b643a);
+            
+        
+
+        marker_64d223b6e5d199ebc4eca1dd3aecc58f.bindPopup(popup_2717374ac54fcfcb4eb31dd1f3f8e015)
+        ;
+
+        
+    
+    
+                marker_64d223b6e5d199ebc4eca1dd3aecc58f.setIcon(icon_6ab3806b1ee7f5e8a7c79226bf01b7b3);
+            
+    
+            var marker_92cf9b7ae95d5fa6a219f2333224db03 = L.marker(
+                [12.9191, 77.6151],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_523458f22fb6dabf32caa7d05ca63bac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6b214049c09a569a224eda221f7222e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_da79e5bbfb145b92af064884a68c882a = $(`<div id="html_da79e5bbfb145b92af064884a68c882a" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:00<br>         <b>Speed:</b> 16.28 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.919099999999997,77.61510000000003" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_d6b214049c09a569a224eda221f7222e.setContent(html_da79e5bbfb145b92af064884a68c882a);
+            
+        
+
+        marker_92cf9b7ae95d5fa6a219f2333224db03.bindPopup(popup_d6b214049c09a569a224eda221f7222e)
+        ;
+
+        
+    
+    
+                marker_92cf9b7ae95d5fa6a219f2333224db03.setIcon(icon_523458f22fb6dabf32caa7d05ca63bac);
+            
+    
+            var marker_abd3261bf236837888b70ad94f5d8213 = L.marker(
+                [12.9201, 77.6161],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_eb510bac92e045c8014f6589a91ec201 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38708e2c84fb03739f68746ed1d05d1e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_53a5e8dd392fb42c2306f5f0e74dc0d0 = $(`<div id="html_53a5e8dd392fb42c2306f5f0e74dc0d0" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:00<br>         <b>Speed:</b> 21.87 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.920099999999996,77.61610000000003" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_38708e2c84fb03739f68746ed1d05d1e.setContent(html_53a5e8dd392fb42c2306f5f0e74dc0d0);
+            
+        
+
+        marker_abd3261bf236837888b70ad94f5d8213.bindPopup(popup_38708e2c84fb03739f68746ed1d05d1e)
+        ;
+
+        
+    
+    
+                marker_abd3261bf236837888b70ad94f5d8213.setIcon(icon_eb510bac92e045c8014f6589a91ec201);
+            
+    
+            var marker_59852c7fac79848b57172c7e3accbccf = L.marker(
+                [12.9211, 77.6171],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_7c03fd3511f4142718fce701183d4499 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_405177129c0c46e2d24497fbd2807704 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d313b0b16d9c33dd61d2655be07d91af = $(`<div id="html_d313b0b16d9c33dd61d2655be07d91af" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:01<br>         <b>Speed:</b> 29.08 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.921099999999996,77.61710000000004" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_405177129c0c46e2d24497fbd2807704.setContent(html_d313b0b16d9c33dd61d2655be07d91af);
+            
+        
+
+        marker_59852c7fac79848b57172c7e3accbccf.bindPopup(popup_405177129c0c46e2d24497fbd2807704)
+        ;
+
+        
+    
+    
+                marker_59852c7fac79848b57172c7e3accbccf.setIcon(icon_7c03fd3511f4142718fce701183d4499);
+            
+    
+            var marker_d258b6ee6c9ce2cdf1e2fd3836e7e501 = L.marker(
+                [12.9221, 77.6181],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_2eb3889dc0041d82674ec7272271472f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb57900e431c678c6e02c64d779ae59e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d1283f91f82b87d4e94eeedf54b66397 = $(`<div id="html_d1283f91f82b87d4e94eeedf54b66397" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:01<br>         <b>Speed:</b> 17.88 km/h<br>         <b>Status:</b> MOVING<br>         <b>Alert:</b> GEOFENCE_BREACH<br>         <a href="https://www.google.com/maps?q=12.922099999999995,77.61810000000004" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_eb57900e431c678c6e02c64d779ae59e.setContent(html_d1283f91f82b87d4e94eeedf54b66397);
+            
+        
+
+        marker_d258b6ee6c9ce2cdf1e2fd3836e7e501.bindPopup(popup_eb57900e431c678c6e02c64d779ae59e)
+        ;
+
+        
+    
+    
+                marker_d258b6ee6c9ce2cdf1e2fd3836e7e501.setIcon(icon_2eb3889dc0041d82674ec7272271472f);
+            
+    
+            var marker_d47cc525dd8f0c1b4d852d61f21f5d40 = L.marker(
+                [12.918641, 77.614152],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_79411a2bfde1ef0b60d2b501b18b5bd5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db051cb18514930a5c71e1e189c872ad = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fa3809b64a6ff3cfb8337f0c2e8dda6a = $(`<div id="html_fa3809b64a6ff3cfb8337f0c2e8dda6a" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:03<br>         <b>Speed:</b> 81.07 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.918640745431812,77.61415189807752" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_db051cb18514930a5c71e1e189c872ad.setContent(html_fa3809b64a6ff3cfb8337f0c2e8dda6a);
+            
+        
+
+        marker_d47cc525dd8f0c1b4d852d61f21f5d40.bindPopup(popup_db051cb18514930a5c71e1e189c872ad)
+        ;
+
+        
+    
+    
+                marker_d47cc525dd8f0c1b4d852d61f21f5d40.setIcon(icon_79411a2bfde1ef0b60d2b501b18b5bd5);
+            
+    
+            var marker_a848622e2775fc7bd4ec68f9128e72ed = L.marker(
+                [12.923319, 77.61712],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_0ed3fc2eb1744508c8938771dc70718b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6f39e0bb7d65be5f241702cfa7767745 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ff0f2804de1c41faf011d84de3ea50b1 = $(`<div id="html_ff0f2804de1c41faf011d84de3ea50b1" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:03<br>         <b>Speed:</b> 75.44 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.92331930428748,77.61711958246121" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_6f39e0bb7d65be5f241702cfa7767745.setContent(html_ff0f2804de1c41faf011d84de3ea50b1);
+            
+        
+
+        marker_a848622e2775fc7bd4ec68f9128e72ed.bindPopup(popup_6f39e0bb7d65be5f241702cfa7767745)
+        ;
+
+        
+    
+    
+                marker_a848622e2775fc7bd4ec68f9128e72ed.setIcon(icon_0ed3fc2eb1744508c8938771dc70718b);
+            
+    
+            var marker_02bf17637a5be28a56856bed5b71367e = L.marker(
+                [12.928033, 77.620727],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_6abf22526886a08355948b3ccec5094a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f8aef9f1394168143003a4bf00eb99e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8d676342cf42bea4d209fa43a0ec6509 = $(`<div id="html_8d676342cf42bea4d209fa43a0ec6509" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:04<br>         <b>Speed:</b> 80.26 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.928033224425286,77.62072672839908" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_4f8aef9f1394168143003a4bf00eb99e.setContent(html_8d676342cf42bea4d209fa43a0ec6509);
+            
+        
+
+        marker_02bf17637a5be28a56856bed5b71367e.bindPopup(popup_4f8aef9f1394168143003a4bf00eb99e)
+        ;
+
+        
+    
+    
+                marker_02bf17637a5be28a56856bed5b71367e.setIcon(icon_6abf22526886a08355948b3ccec5094a);
+            
+    
+            var marker_f927c943cd741be3b38b89b954124eb8 = L.marker(
+                [12.932157, 77.625261],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_8e4cad744793be3841fe8e71ecffd98e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3112ffda2aa124a6e9a49ef39bcbc71c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_34bfef83c741f2990232387590cd6d27 = $(`<div id="html_34bfef83c741f2990232387590cd6d27" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:05<br>         <b>Speed:</b> 88.25 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.932157230314933,77.62526135561583" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_3112ffda2aa124a6e9a49ef39bcbc71c.setContent(html_34bfef83c741f2990232387590cd6d27);
+            
+        
+
+        marker_f927c943cd741be3b38b89b954124eb8.bindPopup(popup_3112ffda2aa124a6e9a49ef39bcbc71c)
+        ;
+
+        
+    
+    
+                marker_f927c943cd741be3b38b89b954124eb8.setIcon(icon_8e4cad744793be3841fe8e71ecffd98e);
+            
+    
+            var marker_cf4c60595df7b9ea4631f3fca6833af1 = L.marker(
+                [12.934862, 77.62781],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_098deb680dc466adc5beaf2c21d3b4c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc1d730cf9c8ede5e8c58b870a0250c5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e31c575e4069c1a6901216bd87fbfcf3 = $(`<div id="html_e31c575e4069c1a6901216bd87fbfcf3" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:05<br>         <b>Speed:</b> 63.64 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.934861690605524,77.62780974178966" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_fc1d730cf9c8ede5e8c58b870a0250c5.setContent(html_e31c575e4069c1a6901216bd87fbfcf3);
+            
+        
+
+        marker_cf4c60595df7b9ea4631f3fca6833af1.bindPopup(popup_fc1d730cf9c8ede5e8c58b870a0250c5)
+        ;
+
+        
+    
+    
+                marker_cf4c60595df7b9ea4631f3fca6833af1.setIcon(icon_098deb680dc466adc5beaf2c21d3b4c2);
+            
+    
+            var marker_f9369c9ee04accda76ed9b941d78c376 = L.marker(
+                [12.937449, 77.62988],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_6b154852a745820c94a3bf8234ef42d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_99468e10dac7253f3821d8e3470aef14 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b7258896193d970e34b20611c1f1e4c3 = $(`<div id="html_b7258896193d970e34b20611c1f1e4c3" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:06<br>         <b>Speed:</b> 83.21 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.937448511012706,77.62987973366447" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_99468e10dac7253f3821d8e3470aef14.setContent(html_b7258896193d970e34b20611c1f1e4c3);
+            
+        
+
+        marker_f9369c9ee04accda76ed9b941d78c376.bindPopup(popup_99468e10dac7253f3821d8e3470aef14)
+        ;
+
+        
+    
+    
+                marker_f9369c9ee04accda76ed9b941d78c376.setIcon(icon_6b154852a745820c94a3bf8234ef42d2);
+            
+    
+            var marker_703aa3e371ee9274ace748d05356dc58 = L.marker(
+                [12.941942, 77.633517],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_801d5ebcf5c7fcb073a104ef40139faa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebae89250153bc56ea94b671591b1029 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7db57c73d082288f97e3f5ed3c264eeb = $(`<div id="html_7db57c73d082288f97e3f5ed3c264eeb" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:07<br>         <b>Speed:</b> 66.71 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.941941796526617,77.63351720554913" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_ebae89250153bc56ea94b671591b1029.setContent(html_7db57c73d082288f97e3f5ed3c264eeb);
+            
+        
+
+        marker_703aa3e371ee9274ace748d05356dc58.bindPopup(popup_ebae89250153bc56ea94b671591b1029)
+        ;
+
+        
+    
+    
+                marker_703aa3e371ee9274ace748d05356dc58.setIcon(icon_801d5ebcf5c7fcb073a104ef40139faa);
+            
+    
+            var marker_4e358a215a0da92d53f64a372af962b2 = L.marker(
+                [12.946152, 77.637078],
+                {
+}
+            ).addTo(map_61c5ce8f362f237e472fba63abf0eada);
+        
+    
+            var icon_5fbc005e7cdae5dfd9b512b8c1ad891c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adee908276ec2f24b246d0f925acb504 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_15c32317082f0f101bef8a46d12949a2 = $(`<div id="html_15c32317082f0f101bef8a46d12949a2" style="width: 100.0%; height: 100.0%;">         <b>Time:</b> 2026-06-10 14:07:07<br>         <b>Speed:</b> 71.66 km/h<br>         <b>Status:</b> THEFT_DETECTED<br>         <b>Alert:</b> THEFT_ALERT<br>         <a href="https://www.google.com/maps?q=12.94615196332025,77.6370783751319" target="_blank">📍 Google Maps</a>         </div>`)[0];
+                popup_adee908276ec2f24b246d0f925acb504.setContent(html_15c32317082f0f101bef8a46d12949a2);
+            
+        
+
+        marker_4e358a215a0da92d53f64a372af962b2.bindPopup(popup_adee908276ec2f24b246d0f925acb504)
+        ;
+
+        
+    
+    
+                marker_4e358a215a0da92d53f64a372af962b2.setIcon(icon_5fbc005e7cdae5dfd9b512b8c1ad891c);
+            
+</script>
+</html>
